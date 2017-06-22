@@ -1,5 +1,3 @@
-# Customization
-
 `wal` can be extended to support a wide range of programs and applications through the use of scripting or colorscheme files in generates. For example: The `colors.css` file allows you to use the generated colors in your `css` files to update your startpage's colors on the fly.
 
 
