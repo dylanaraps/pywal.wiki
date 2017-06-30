@@ -11,7 +11,7 @@ Another customization example is a custom script I've created called `wal-set` \
 * [vim](#vim)
 * [Emacs](#emacs)
 * [polybar](#polybar)
-* [konsole](#konsole]
+* [konsole](#konsole)
 * [Shell Variables](#shell-variables)
 * [SCSS variables](#scss-variables)
 * [CSS variables](#css-variables)
