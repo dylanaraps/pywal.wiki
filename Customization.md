@@ -104,7 +104,7 @@ In the shell:
 ```sh
 # Once the file is sourced you can use the colors like this:
 
-dylan ~ >echo "$color0"
+dylan ~ >echo "$background"
 #282A23
 
 dylan ~ >echo "$color0 $color5"
@@ -128,8 +128,12 @@ Example:
 @import '/home/dylan/.cache/wal/colors.scss';
 
 body {
-    background: $color0;
-    color: $color7;
+    background: $background;
+    color: $foreground;
+}
+
+a {
+    color: $color4;
 }
 ```
 
