@@ -1,7 +1,5 @@
 This Wiki page will list the differences between both `pywal` and `wal` to clear some confusion between the versions.
 
-## What's different in `pywal`?
-
 
 **General**
 
