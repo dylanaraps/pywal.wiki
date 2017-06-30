@@ -164,7 +164,7 @@ Example CSS:
 
 The file is called `colors.json` and contains the hex colors for `background`, `foreground` and `cursor` as well as the colors `0-15`.
 
-Example `colors` file:
+Example `colors.json` file:
 
 ```json
 {
