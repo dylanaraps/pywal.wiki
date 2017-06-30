@@ -11,6 +11,7 @@ Another customization example is a custom script I've created called `wal-set` \
 * [vim](#vim)
 * [Emacs](#emacs)
 * [polybar](#polybar)
+* [konsole](#konsole]
 * [Shell Variables](#shell-variables)
 * [SCSS variables](#scss-variables)
 * [CSS variables](#css-variables)
@@ -85,6 +86,11 @@ Example:
 fg = ${xrdb:color7}
 bg = ${xrdb:color2}
 ```
+
+
+## Konsole
+
+`wal` generates a Konsole colorscheme that can be imported into Konsole. The file is called `colors-konsole.colorscheme` and is located in the cache folder.
 
 
 ## Shell Variables
