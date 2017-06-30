@@ -166,7 +166,7 @@ The file is called `colors.json` and contains the hex colors for `background`, `
 
 Example `colors` file:
 
-```
+```json
 {
     "special": {
         "background": "#4A3636",
