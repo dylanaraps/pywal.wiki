@@ -75,6 +75,7 @@ colorscheme wal
 
 Install [this package](https://github.com/cqql/xresources-theme), which will make Emacs use your X environment's colors instead of its default colors.
 
+
 ## polybar
 
 Polybar can read colors from `Xresources` to set the bar's colors.
@@ -84,18 +85,6 @@ Example:
 ```vim
 fg = ${xrdb:color7}
 bg = ${xrdb:color2}
-```
-
-## iTerm2
-
-There's a script called `wal2iterm` in `contrib/wal2iterm` which converts the generated colors to an importable iTerm2 colorscheme.
-
-The themes are stored in the `wal` cache directory. (`${HOME}/.cache/wal/itermcolors`).
-
-Example:
-
-```sh
-wal -i "IMAGE" -o "/path/to/wal2iterm/wal2iterm"
 ```
 
 
@@ -145,6 +134,7 @@ body {
 }
 ```
 
+
 ## CSS variables
 
 `wal` also exports the colors as CSS variables for use with Stylish or userChrome.css.
@@ -171,41 +161,41 @@ Example CSS:
 
 ## Scripting
 
-`wal` also exports the colors in a plain text format. This is helpful when you want use the plain colors in another script. See the script in `contrib/wal2iterm` for an example.
+`wal` also exports the colors in a json. This is helpful when you want use the colors in another script.
 
-The file is called `colors` and just contains the hex values one per line in the order of 0-15.
+The file is called `colors.json` and contains the hex colors for `background`, `foreground` and `cursor` as well as the colors `0-15`.
 
 Example `colors` file:
 
 ```
-#0C2B32
-#9C7648
-#B78742
-#B4884D
-#AC8C64
-#D19D62
-#61828A
-#F0DEC0
-#666666
-#9C7648
-#B78742
-#B4884D
-#AC8C64
-#D19D62
-#61828A
-#F0DEC0
+{
+    "special": {
+        "background": "#4A3636",
+        "foreground": "#F8F8F8",
+        "cursor": "#F8F8F8"
+    },
+    "colors": {
+        "color0": "#4A3636",
+        "color1": "#EDD0B0",
+        "color2": "#EDB7C8",
+        "color3": "#E0D4DC",
+        "color4": "#F4D3D0",
+        "color5": "#F5E8D6",
+        "color6": "#F5EDEA",
+        "color7": "#F8F8F8",
+        "color8": "#999999",
+        "color9": "#EDD0B0",
+        "color10": "#EDB7C8",
+        "color11": "#E0D4DC",
+        "color12": "#F4D3D0",
+        "color13": "#F5E8D6",
+        "color14": "#F5EDEA",
+        "color15": "#F8F8F8"
+    }
+}
 ```
 
-Example usage in a script:
-
-```sh
-# Create an array with the plain hex colors ordered 0-15.
-c=($(< "${cache_dir}/colors"))
-
-# Remove the leading '#' if needed.
-c=("${c[@]//\#}")
-```
 
 ## Terminal.sexy
 
-You can import `wal`'s colors into Terminal.sexy by copy-pasting the contents of the `xcolors` file located in the cache directory.
+You can import `wal`'s colors into Terminal.sexy by copy-pasting the contents of the `colors.Xresources` file located in the cache directory.
