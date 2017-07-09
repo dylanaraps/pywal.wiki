@@ -178,6 +178,8 @@ Example `colors.json` file:
 
 ```json
 {
+    "wallpaper": "/path/yo/img.jpg",
+
     "special": {
         "background": "#4A3636",
         "foreground": "#F8F8F8",
