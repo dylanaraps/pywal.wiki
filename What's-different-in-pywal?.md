@@ -37,9 +37,11 @@ This Wiki page will list the differences between both `pywal` and `wal` to clear
 
 - Exports colors in `json`.
 - Exports colors as Konsole colorschemes.
+- Exports `xclock` colors.
 
 
 **Other**
 
 - Vim colorscheme moved to own repo.
     - https://github.com/dylanaraps/wal.vim
+- Wallpaper is now exported in the export files.
