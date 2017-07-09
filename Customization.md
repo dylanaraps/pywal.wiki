@@ -116,6 +116,9 @@ dylan ~ >echo "$background"
 dylan ~ >echo "$color0 $color5"
 #282A23 #BCC3CE
 
+dylan ~ >echo "$wallpaper"
+/home/dylan/Pictures/Wallpapers/1.jpg
+
 # lemonbar example
 lemonbar -B "$color7" -F "$color0"
 ```
@@ -134,12 +137,16 @@ Example:
 @import '/home/dylan/.cache/wal/colors.scss';
 
 body {
-    background: $background;
-    color: $foreground;
+  background: $background;
+  color: $foreground;
+}
+
+main {
+  background-image: url($wallpaper);
 }
 
 a {
-    color: $color4;
+  color: $color4;
 }
 ```
 
@@ -157,6 +164,7 @@ Example CSS:
 
 /* Use the variables */
 #nav-bar {
+    background-image: url(var(--wallpaper));
     background-color: var(--color3) !important;
     color: var(--color7) !important;
 }
@@ -178,7 +186,7 @@ Example `colors.json` file:
 
 ```json
 {
-    "wallpaper": "/path/yo/img.jpg",
+    "wallpaper": "/path/to/img.jpg",
 
     "special": {
         "background": "#4A3636",
