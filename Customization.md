@@ -20,9 +20,9 @@ Another customization example is a custom script I've created called `wal-set` \
 * [Terminal.sexy](#terminalsexy)
 
 
-## i3
+## [i3](https://i3wm.org/)
 
-To use `wal` with i3 you have to make some modifications to your i3 config file.
+To use `wal` with [i3](https://i3wm.org/) you have to make some modifications to your i3 config file.
 
 i3 can read colors from `Xresources` into config variables! This allows us to change i3's colors dynamically. On run `wal` will detect that you're running i3 and reload your config for you. If you've set it up correctly i3 will then use your new colorscheme.
 
@@ -51,12 +51,12 @@ bindsym $mod+d exec dmenu_run -nb "$fg" -nf "$bg" -sb "$bg" -sf "$fg"
 ```
 
 
-## rofi
+## [rofi](https://davedavenport.github.io/rofi/)
 
 `wal` updates rofi's colors for you out of the box, automatically.
 
 
-## vim
+## [vim](http://www.vim.org/)
 
 I've created a vim colorscheme for use with with the colors `wal` generates and you can install it using any vim package manager. The colorscheme uses your terminal colors so it'll adapt to the colorscheme changes automatically.
 
@@ -71,12 +71,12 @@ Plug 'dylanaraps/wal.vim'
 colorscheme wal
 ```
 
-## Emacs
+## [Emacs](https://www.gnu.org/software/emacs/)
 
 Install [this package](https://github.com/cqql/xresources-theme), which will make Emacs use your X environment's colors instead of its default colors.
 
 
-## polybar
+## [polybar](https://github.com/jaagr/polybar)
 
 Polybar can read colors from `Xresources` to set the bar's colors.
 
@@ -88,7 +88,7 @@ bg = ${xrdb:color2}
 ```
 
 
-## Konsole
+## [Konsole](https://konsole.kde.org/)
 
 `wal` generates a Konsole colorscheme that can be imported into Konsole. The file is called `colors-konsole.colorscheme` and is located in the cache folder.
 
@@ -171,7 +171,7 @@ Example CSS:
 
 ```
 
-## PuTTY
+## [PuTTY](http://www.putty.org/)
 
 `wal` also exports the colors so they can be used with PuTTY. After running `wal`, a file will be created (`$HOME/.cache/wal/colors-putty.reg`) that can be executed on a Windows machine to create a new PuTTY session with the generated colors. Once the file is executed, you can select `Wal` from the *Saved Sessions* list.
 
@@ -215,6 +215,6 @@ Example `colors.json` file:
 ```
 
 
-## Terminal.sexy
+## [Terminal.sexy](http://terminal.sexy)
 
 You can import `wal`'s colors into Terminal.sexy by copy-pasting the contents of the `colors.Xresources` file located in the cache directory.
