@@ -1,6 +1,3 @@
-## Installation
-
-
 ### Pip install
 
 ```sh
