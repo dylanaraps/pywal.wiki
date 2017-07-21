@@ -134,3 +134,22 @@ N/A
 **Purpose:**
 
 This function takes template files from a directory, substitutes the markers and exports the file to the `cache_dir`.
+
+
+### `wal.set_wallpaper(image)`
+
+**Parameters:**
+
+- **`image`**: 
+    - Optional: `False`
+    - Type: `Path`
+    - A `Path` object pointing to a valid image.
+    - Example: The output of `wal.get_image()`
+
+**Returns:**
+
+N/A
+
+**Purpose:**
+
+This function takes an image as input and sets the wallpaper.
