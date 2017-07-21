@@ -6,16 +6,46 @@
 
 ## Functions
 
+
 ### `get_image(image, cache_dir)`
 
 **Parameters:**
 
 - **`image`**: 
+    - Optional: `False`
     - A path to an image or a directory.
     - When a directory is passed `wal` will select a random image from the directory.
 - **`cache_dir`**: 
-    - This is optional, only set it if you'd like to use a different cache location.
+    - Optional: `True`
+    - Default: `~/.cache/wal`
+    - Only set it if you'd like to use a different cache location.
 
 **Returns:**
 
 This function validates image input and returns a `Path` object.
+
+
+### `create_palette(image, cache_dir, color_count, quiet)`
+
+**Parameters:**
+
+- **`image`**: 
+    - Optional: `False`
+    - A `Path` object pointing to a valid image.
+    - Example: The output of `get_image()`
+- **`cache_dir`**: 
+    - Optional: `True`
+    - Default: `~/.cache/wal`
+    - Only set it if you'd like to use a different cache location.
+- **`color_count`**:
+    - Optional: `True`
+    - Default: `16`
+    - How many colors to return.
+- **`quiet`**:
+    - Optional: `True`
+    - Default: `False`
+    - Whether or not to display notifications.
+
+**Returns:**
+
+This function generates a colorscheme using `imagemagick` and returns a `dict` containing the colors.
