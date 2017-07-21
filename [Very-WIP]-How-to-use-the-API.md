@@ -2,6 +2,7 @@
 
 - **[Functions](#functions)**
     - [get_image()](#get_imageimage-cache_dir)
+    - [create_pallette()](#create_paletteimage-cache_dir-color_count-quiet)
 
 
 ## Functions
