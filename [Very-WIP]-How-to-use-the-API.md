@@ -1,8 +1,8 @@
 ## Table of Contents
 
 - **[Functions](#functions)**
-    - [wal.get_image()](#get_imageimage-cache_dir)
-    - [wal.create_pallette()](#create_paletteimage-cache_dir-color_count-quiet)
+    - [wal.get_image()](#walget_imageimage-cache_dir)
+    - [wal.create_pallette()](#walcreate_paletteimage-cache_dir-color_count-quiet)
 
 
 ## Functions
