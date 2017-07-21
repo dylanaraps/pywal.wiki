@@ -1,14 +1,14 @@
 ## Table of Contents
 
 - **[Functions](#functions)**
-    - [get_image()](#get_imageimage-cache_dir)
-    - [create_pallette()](#create_paletteimage-cache_dir-color_count-quiet)
+    - [wal.get_image()](#get_imageimage-cache_dir)
+    - [wal.create_pallette()](#create_paletteimage-cache_dir-color_count-quiet)
 
 
 ## Functions
 
 
-### `get_image(image, cache_dir)`
+### `wal.get_image(image, cache_dir)`
 
 **Parameters:**
 
@@ -26,7 +26,7 @@
 This function validates image input and returns a `Path` object.
 
 
-### `create_palette(image, cache_dir, color_count, quiet)`
+### `wal.create_palette(image, cache_dir, color_count, quiet)`
 
 **Parameters:**
 
