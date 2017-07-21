@@ -1,6 +1,7 @@
 ## Table of Contents
 
-- **Functions**
+- **[Functions](#functions)**
+    - [get_image()](#get_imageimage-cache_dir)
 
 
 ## Functions
