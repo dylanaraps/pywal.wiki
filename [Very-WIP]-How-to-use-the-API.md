@@ -85,3 +85,22 @@ N/A
 **Purpose:**
 
 This function uses a `dict` of colors to apply the colorscheme to every open terminal emulator.
+
+
+### `wal.reload_env(cache_dir)`
+
+**Parameters:**
+
+- **`cache_dir`**: 
+    - Optional: `True`
+    - Type: `Path`
+    - Default: `~/.cache/wal`
+    - Only set it if you'd like to use a different cache location.
+
+**Returns:**
+
+N/A
+
+**Purpose:**
+
+This function reloads various programs and imports the colors into the `xrdb`.
