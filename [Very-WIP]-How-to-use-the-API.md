@@ -3,6 +3,7 @@
 - **[Functions](#functions)**
     - [wal.get_image()](#walget_imageimage-cache_dir)
     - [wal.create_pallette()](#walcreate_paletteimage-cache_dir-color_count-quiet)
+    - [wal.send_sequences()](#walsend_sequencescolors-vte-cache_dir)
 
 
 ## Functions
