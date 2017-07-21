@@ -6,6 +6,7 @@
     - [wal.send_sequences()](#walsend_sequencescolors-vte-cache_dir)
     - [wal.reload_env()](#walreload_envcache_dir)
     - [wal.export_all_templates()](#walexport_all_templatescolors-cache_dir-template_dir)
+    - [wal.set_wallpaper()](#walset_wallpaperimage)
 
 
 ## Functions
