@@ -7,6 +7,7 @@
     - [wal.reload_env()](#walreload_envcache_dir)
     - [wal.export_all_templates()](#walexport_all_templatescolors-cache_dir-template_dir)
     - [wal.set_wallpaper()](#walset_wallpaperimage)
+    - [wal.reload_colors()](#walset_wallpaperimage)
 
 
 ## Functions
