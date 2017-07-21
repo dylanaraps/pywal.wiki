@@ -5,6 +5,7 @@
     - [wal.create_pallette()](#walcreate_paletteimage-cache_dir-color_count-quiet)
     - [wal.send_sequences()](#walsend_sequencescolors-vte-cache_dir)
     - [wal.reload_env()](#walreload_envcache_dir)
+    - [wal.export_all_templates()](#walexport_all_templatescolors-cache_dir-template_dir)
 
 
 ## Functions
