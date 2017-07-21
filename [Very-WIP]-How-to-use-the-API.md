@@ -14,10 +14,12 @@
 
 - **`image`**: 
     - Optional: `False`
+    - Type: `Path`
     - A path to an image or a directory.
     - When a directory is passed `wal` will select a random image from the directory.
 - **`cache_dir`**: 
     - Optional: `True`
+    - Type: `Path`
     - Default: `~/.cache/wal`
     - Only set it if you'd like to use a different cache location.
 
@@ -32,18 +34,22 @@ This function validates image input and returns a `Path` object.
 
 - **`image`**: 
     - Optional: `False`
+    - Type: `Path`
     - A `Path` object pointing to a valid image.
     - Example: The output of `get_image()`
 - **`cache_dir`**: 
     - Optional: `True`
+    - Type: `Path`
     - Default: `~/.cache/wal`
     - Only set it if you'd like to use a different cache location.
 - **`color_count`**:
     - Optional: `True`
+    - Type: `integer`
     - Default: `16`
     - How many colors to return.
 - **`quiet`**:
     - Optional: `True`
+    - Type: `boolean`
     - Default: `False`
     - Whether or not to display notifications.
 
