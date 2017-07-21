@@ -36,7 +36,7 @@ This function validates image input and returns a `Path` object.
     - Optional: `False`
     - Type: `Path`
     - A `Path` object pointing to a valid image.
-    - Example: The output of `get_image()`
+    - Example: The output of `wal.get_image()`
 - **`cache_dir`**: 
     - Optional: `True`
     - Type: `Path`
@@ -56,3 +56,31 @@ This function validates image input and returns a `Path` object.
 **Returns:**
 
 This function generates a colorscheme using `imagemagick` and returns a `dict` containing the colors.
+
+
+### `wal.send_sequences(colors, vte, cache_dir)`
+
+**Parameters:**
+
+- **`colors`**: 
+    - Optional: `False`
+    - Type: `dict`
+    - Example: The output of `wal.create_palette()`
+- **`vte`**:
+    - Optional: `False`
+    - Type: `boolean`
+    - Set this to `True` if you're using a VTE based terminal.
+        - xfce4-terminal, termite, gnome-terminal etc.
+- **`cache_dir`**: 
+    - Optional: `True`
+    - Type: `Path`
+    - Default: `~/.cache/wal`
+    - Only set it if you'd like to use a different cache location.
+
+**Returns:**
+
+N/A
+
+**Purpose:**
+
+This function uses a `dict` of colors to apply the colorscheme to every open terminal emulator.
