@@ -154,3 +154,27 @@ N/A
 **Purpose:**
 
 This function takes an image as input and sets the wallpaper.
+
+
+### `wal.reload_colors(vte, cache_dir)`
+
+**Parameters:**
+
+- **`vte`**:
+    - Optional: `False`
+    - Type: `boolean`
+    - Set this to `True` if you're using a VTE based terminal.
+        - xfce4-terminal, termite, gnome-terminal etc.
+- **`cache_dir`**: 
+    - Optional: `True`
+    - Type: `Path`
+    - Default: `~/.cache/wal`
+    - Only set it if you'd like to use a different cache location.
+
+**Returns:**
+
+N/A
+
+**Purpose:**
+
+This function reapplies the colorscheme to the terminal. Same as `wal -r`.
