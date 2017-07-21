@@ -1,3 +1,8 @@
+## Table of Contents
+
+- **Functions**
+
+
 ## Functions
 
 ### `get_image(image, cache_dir)`
