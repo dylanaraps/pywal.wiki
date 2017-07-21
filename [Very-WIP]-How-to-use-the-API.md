@@ -105,3 +105,31 @@ N/A
 **Purpose:**
 
 This function reloads various programs and imports the colors into the `xrdb`.
+
+
+### `wal.export_all_templates(colors, cache_dir, template_dir)`
+
+**Parameters:**
+
+- **`colors`**: 
+    - Optional: `False`
+    - Type: `dict`
+    - Example: The output of `wal.create_palette()`
+- **`cache_dir`**: 
+    - Optional: `True`
+    - Type: `Path`
+    - Default: `~/.cache/wal`
+    - Only set it if you'd like to use a different cache location.
+- **`template_dir`**: 
+    - Optional: `True`
+    - Type: `Path`
+    - Default: `Uses files included in pywal`
+    - Only set it if you'd like to source templates from a different directory.
+
+**Returns:**
+
+N/A
+
+**Purpose:**
+
+This function takes template files from a directory, substitutes the markers and exports the file to the `cache_dir`.
