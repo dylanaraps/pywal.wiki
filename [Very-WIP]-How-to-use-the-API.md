@@ -5,7 +5,7 @@
     - [pywal.create_pallette()](#pywalcreate_paletteimg-cache_dir-color_count-quiet)
     - [pywal.send_sequences()](#pywalsend_sequencescolors-vte-cache_dir)
     - [pywal.reload_env()](#pywalreload_envcache_dir)
-    - [pywal.export_all()](#pywalexport_all_templatescolors-cache_dir-template_dir)
+    - [pywal.export_all()](#pywalexport_allcolors-cache_dir-template_dir)
     - [pywal.export()](#pywalexportcolors-file-cache_dir)
     - [pywal.set_wallpaper()](#pywalset_wallpaperimg)
     - [pywal.reload_colors()](#pywalreload_colorsvte-cache_dir)
