@@ -5,7 +5,7 @@
     - [pywal.create_pallette()](#pywalcreate_paletteimg-cache_dir-color_count-quiet)
     - [pywal.send_sequences()](#pywalsend_sequencescolors-vte-cache_dir)
     - [pywal.reload_env()](#pywalreload_envcache_dir)
-    - [pywal.export_all()](#pywalexport_allcolors-cache_dir-template_dir)
+    - [pywal.export_all()](#pywalexport_allcolors-cache_dir)
     - [pywal.export()](#pywalexportcolors-file-cache_dir)
     - [pywal.set_wallpaper()](#pywalset_wallpaperimg)
     - [pywal.reload_colors()](#pywalreload_colorsvte-cache_dir)
@@ -113,7 +113,7 @@ N/A
 This function reloads various programs and imports the colors into the `xrdb`.
 
 
-### `pywal.export_all(colors, cache_dir, template_dir)`
+### `pywal.export_all(colors, cache_dir)`
 
 **Parameters:**
 
@@ -126,11 +126,6 @@ This function reloads various programs and imports the colors into the `xrdb`.
     - Type: `Path`
     - Default: `~/.cache/wal`
     - Only set it if you'd like to use a different cache location.
-- **`template_dir`**: 
-    - Optional: `True`
-    - Type: `Path`
-    - Default: `Uses files included in pywal`
-    - Only set this if you'd like to use a different cache location.
 
 **Returns:**
 
