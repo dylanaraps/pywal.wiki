@@ -200,7 +200,7 @@ def main():
 
     # Return a dict with the palette.
     # Set quiet to 'True' to disable notifications.
-    colors = pywal.create_palette(image, quiet=False)
+    colors = pywal.create_palette(image)
 
     # Apply the palette to all open terminals.
     # Second argument is a boolean for VTE terminals.
@@ -208,11 +208,11 @@ def main():
     # VTE based. (xfce4-terminal, termite, gnome-terminal.)
     pywal.send_sequences(colors, vte=False)
 
-    # Reload xrdb, i3 and polybar.
-    pywal.reload_env()
-
     # Export template files.
     pywal.export_all_templates(colors)
+
+    # Reload xrdb, i3 and polybar.
+    pywal.reload_env()
 
     # Set the wallpaper.
     pywal.set_wallpaper(image)
@@ -253,7 +253,7 @@ def main():
     #
     # The last argument is 'quiet' mode. When set to true, no notifications
     # are displayed.
-    colors = pywal.create_palette(image, CACHE_DIR, COLOR_COUNT, quiet=True)
+    colors = pywal.create_palette(image, CACHE_DIR, COLOR_COUNT)
 
     # Apply the palette to all open terminals.
     # Second argument is a boolean for VTE terminals.
@@ -261,11 +261,11 @@ def main():
     # VTE based. (xfce4-terminal, termite, gnome-terminal.)
     pywal.send_sequences(colors, False, CACHE_DIR)
 
-    # Reload xrdb, i3 and polybar.
-    pywal.reload_env(CACHE_DIR)
-
     # Export template files.
     pywal.export_all_templates(colors, CACHE_DIR)
+
+    # Reload xrdb, i3 and polybar.
+    pywal.reload_env(CACHE_DIR)
 
     # Set the wallpaper.
     pywal.set_wallpaper(image)
