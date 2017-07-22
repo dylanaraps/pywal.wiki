@@ -10,6 +10,7 @@
     - [wal.reload_colors()](#walreload_colorsvte-cache_dir)
 - **[Examples](#examples)**
     - [Simple Example](#simple-example)
+    - [More Complex Example (Custom cache location)](#more-complex-example-using-custom-cache-location)
 
 
 ## Functions
