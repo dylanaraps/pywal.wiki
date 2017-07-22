@@ -5,7 +5,8 @@
     - [pywal.create_pallette()](#pywalcreate_paletteimg-cache_dir-color_count-quiet)
     - [pywal.send_sequences()](#pywalsend_sequencescolors-vte-cache_dir)
     - [pywal.reload_env()](#pywalreload_envcache_dir)
-    - [pywal.export_all_templates()](#pywalexport_all_templatescolors-cache_dir-template_dir)
+    - [pywal.export_all()](#pywalexport_all_templatescolors-cache_dir-template_dir)
+    - [pywal.export()]()
     - [pywal.set_wallpaper()](#pywalset_wallpaperimg)
     - [pywal.reload_colors()](#pywalreload_colorsvte-cache_dir)
 - **[Examples](#examples)**
@@ -138,6 +139,39 @@ N/A
 **Purpose:**
 
 This function takes template files from a directory, substitutes the markers and exports the file to the `cache_dir`.
+
+
+### `pywal.export(colors, file, cache_dir)`
+
+**Parameters:**
+
+- **`colors`**: 
+    - Optional: `False`
+    - Type: `dict`
+    - Example: The output of `wal.create_palette()`
+- **`file`**: 
+    - Optional: `False`
+    - Type: `string`
+    - Values: `colors.css`, `colors-konsole.colorscheme`, `colors.scss`, `colors.Xresources`, `colors.json`, `colors-putty.reg`, `colors.sh`
+    - Which template file to export.
+    - Example: `pywal.export(colors, "colors.css")`
+- **`cache_dir`**: 
+    - Optional: `True`
+    - Type: `Path`
+    - Default: `~/.cache/wal`
+    - Only set it if you'd like to use a different cache location.
+
+**Returns:**
+
+N/A
+
+**Purpose:**
+
+This function exports the colors in the specified format.
+
+**Note:**
+
+If you'd like to export in all formats use `pywal.export_all()`.
 
 
 ### `pywal.set_wallpaper(image)`
