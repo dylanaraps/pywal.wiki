@@ -187,6 +187,7 @@ This function reapplies the colorscheme to the terminal. Same as `wal -r`.
 
 ### Simple example.
 
+
 ```py
 """Simple script for wal api."""
 import pywal
@@ -208,8 +209,12 @@ def main():
     # VTE based. (xfce4-terminal, termite, gnome-terminal.)
     pywal.send_sequences(colors, vte=False)
 
-    # Export template files.
-    pywal.export_all_templates(colors)
+    # Export all template files.
+    pywal.export_all(colors)
+
+    # Export individual template files.
+    pywal.export(colors, "colors.Xresources")
+    pywal.export(colors, "colors.sh")
 
     # Reload xrdb, i3 and polybar.
     pywal.reload_env()
@@ -238,9 +243,6 @@ COLOR_COUNT = 16
 
 def main():
     """Main function."""
-    # Create the custom cache directory.
-    pywal.util.create_dir(CACHE_DIR / "schemes")
-
     # Validate image and pick a random image if a
     # directory is given below.
     #
@@ -261,8 +263,12 @@ def main():
     # VTE based. (xfce4-terminal, termite, gnome-terminal.)
     pywal.send_sequences(colors, False, CACHE_DIR)
 
-    # Export template files.
-    pywal.export_all_templates(colors, CACHE_DIR)
+    # Export all template files.
+    pywal.export_all(colors, CACHE_DIR)
+
+    # Export individual template files.
+    pywal.export(colors, "colors.Xresources", CACHE_DIR)
+    pywal.export(colors, "colors.sh", CACHE_DIR)
 
     # Reload xrdb, i3 and polybar.
     pywal.reload_env(CACHE_DIR)
