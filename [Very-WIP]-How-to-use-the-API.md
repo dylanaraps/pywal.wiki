@@ -1,13 +1,13 @@
 ## Table of Contents
 
 - **[Functions](#functions)**
-    - [wal.get_image()](#walget_imageimage-cache_dir)
-    - [wal.create_pallette()](#walcreate_paletteimage-cache_dir-color_count-quiet)
-    - [wal.send_sequences()](#walsend_sequencescolors-vte-cache_dir)
-    - [wal.reload_env()](#walreload_envcache_dir)
-    - [wal.export_all_templates()](#walexport_all_templatescolors-cache_dir-template_dir)
-    - [wal.set_wallpaper()](#walset_wallpaperimage)
-    - [wal.reload_colors()](#walreload_colorsvte-cache_dir)
+    - [pywal.get_image()](#walget_imageimage-cache_dir)
+    - [pywal.create_pallette()](#walcreate_paletteimage-cache_dir-color_count-quiet)
+    - [pywal.send_sequences()](#walsend_sequencescolors-vte-cache_dir)
+    - [pywal.reload_env()](#walreload_envcache_dir)
+    - [pywal.export_all_templates()](#walexport_all_templatescolors-cache_dir-template_dir)
+    - [pywal.set_wallpaper()](#walset_wallpaperimage)
+    - [pywal.reload_colors()](#walreload_colorsvte-cache_dir)
 - **[Examples](#examples)**
     - [Simple Example](#simple-example)
     - [More Complex Example (Custom cache location)](#more-complex-example-using-custom-cache-location)
@@ -16,7 +16,7 @@
 ## Functions
 
 
-### `wal.get_image(image, cache_dir)`
+### `pywal.get_image(image, cache_dir)`
 
 **Parameters:**
 
@@ -36,7 +36,7 @@
 This function validates image input and returns a string containing the full path to the image.
 
 
-### `wal.create_palette(image, cache_dir, color_count, notify)`
+### `pywal.create_palette(image, cache_dir, color_count, notify)`
 
 **Parameters:**
 
@@ -65,7 +65,7 @@ This function validates image input and returns a string containing the full pat
 This function generates a colorscheme using `imagemagick` and returns a `dict` containing the colors.
 
 
-### `wal.send_sequences(colors, vte, cache_dir)`
+### `pywal.send_sequences(colors, vte, cache_dir)`
 
 **Parameters:**
 
@@ -93,7 +93,7 @@ N/A
 This function uses a `dict` of colors to apply the colorscheme to every open terminal emulator.
 
 
-### `wal.reload_env(cache_dir)`
+### `pywal.reload_env(cache_dir)`
 
 **Parameters:**
 
@@ -112,7 +112,7 @@ N/A
 This function reloads various programs and imports the colors into the `xrdb`.
 
 
-### `wal.export_all_templates(colors, cache_dir, template_dir)`
+### `pywal.export_all_templates(colors, cache_dir, template_dir)`
 
 **Parameters:**
 
@@ -140,7 +140,7 @@ N/A
 This function takes template files from a directory, substitutes the markers and exports the file to the `cache_dir`.
 
 
-### `wal.set_wallpaper(image)`
+### `pywal.set_wallpaper(image)`
 
 **Parameters:**
 
@@ -158,7 +158,7 @@ N/A
 This function takes an image as input and sets the wallpaper.
 
 
-### `wal.reload_colors(vte, cache_dir)`
+### `pywal.reload_colors(vte, cache_dir)`
 
 **Parameters:**
 
