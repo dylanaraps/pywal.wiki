@@ -2,12 +2,12 @@
 
 - **[Functions](#functions)**
     - [pywal.get_image()](#walget_imageimage-cache_dir)
-    - [pywal.create_pallette()](#walcreate_paletteimage-cache_dir-color_count-quiet)
-    - [pywal.send_sequences()](#walsend_sequencescolors-vte-cache_dir)
-    - [pywal.reload_env()](#walreload_envcache_dir)
-    - [pywal.export_all_templates()](#walexport_all_templatescolors-cache_dir-template_dir)
-    - [pywal.set_wallpaper()](#walset_wallpaperimage)
-    - [pywal.reload_colors()](#walreload_colorsvte-cache_dir)
+    - [pywal.create_pallette()](#pywalcreate_paletteimage-cache_dir-color_count-quiet)
+    - [pywal.send_sequences()](#pywalsend_sequencescolors-vte-cache_dir)
+    - [pywal.reload_env()](#pywalreload_envcache_dir)
+    - [pywal.export_all_templates()](#pywalexport_all_templatescolors-cache_dir-template_dir)
+    - [pywal.set_wallpaper()](#pywalset_wallpaperimage)
+    - [pywal.reload_colors()](#pywalreload_colorsvte-cache_dir)
 - **[Examples](#examples)**
     - [Simple Example](#simple-example)
     - [More Complex Example (Custom cache location)](#more-complex-example-using-custom-cache-location)
