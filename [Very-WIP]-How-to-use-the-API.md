@@ -36,7 +36,7 @@
 This function validates image input and returns a string containing the full path to the image.
 
 
-### `wal.create_palette(image, cache_dir, color_count, quiet)`
+### `wal.create_palette(image, cache_dir, color_count, notify)`
 
 **Parameters:**
 
@@ -54,7 +54,7 @@ This function validates image input and returns a string containing the full pat
     - Type: `integer`
     - Default: `16`
     - How many colors to return.
-- **`quiet`**:
+- **`notify`**:
     - Optional: `True`
     - Type: `boolean`
     - Default: `False`
