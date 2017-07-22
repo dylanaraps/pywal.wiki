@@ -1,12 +1,12 @@
 ## Table of Contents
 
 - **[Functions](#functions)**
-    - [pywal.get_image()](#pywalget_imageimage-cache_dir)
-    - [pywal.create_pallette()](#pywalcreate_paletteimage-cache_dir-color_count-quiet)
+    - [pywal.get_image()](#pywalget_imageimg-cache_dir)
+    - [pywal.create_pallette()](#pywalcreate_paletteimg-cache_dir-color_count-quiet)
     - [pywal.send_sequences()](#pywalsend_sequencescolors-vte-cache_dir)
     - [pywal.reload_env()](#pywalreload_envcache_dir)
     - [pywal.export_all_templates()](#pywalexport_all_templatescolors-cache_dir-template_dir)
-    - [pywal.set_wallpaper()](#pywalset_wallpaperimage)
+    - [pywal.set_wallpaper()](#pywalset_wallpaperimg)
     - [pywal.reload_colors()](#pywalreload_colorsvte-cache_dir)
 - **[Examples](#examples)**
     - [Simple Example](#simple-example)
@@ -16,7 +16,7 @@
 ## Functions
 
 
-### `pywal.get_image(image, cache_dir)`
+### `pywal.get_image(img, cache_dir)`
 
 **Parameters:**
 
@@ -36,7 +36,7 @@
 This function validates image input and returns a string containing the full path to the image.
 
 
-### `pywal.create_palette(image, cache_dir, color_count, notify)`
+### `pywal.create_palette(img, cache_dir, color_count, notify)`
 
 **Parameters:**
 
