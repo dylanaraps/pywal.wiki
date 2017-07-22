@@ -113,7 +113,7 @@ N/A
 This function reloads various programs and imports the colors into the `xrdb`.
 
 
-### `pywal.export_all_templates(colors, cache_dir, template_dir)`
+### `pywal.export_all(colors, cache_dir, template_dir)`
 
 **Parameters:**
 
