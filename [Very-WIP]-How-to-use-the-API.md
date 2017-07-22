@@ -22,7 +22,7 @@
 
 - **`image`**: 
     - Optional: `False`
-    - Type: `Path`
+    - Type: `string`
     - A path to an image or a directory.
     - When a directory is passed `wal` will select a random image from the directory.
 - **`cache_dir`**: 
@@ -33,7 +33,7 @@
 
 **Returns:**
 
-This function validates image input and returns a `Path` object.
+This function validates image input and returns a string containing the full path to the image.
 
 
 ### `wal.create_palette(image, cache_dir, color_count, quiet)`
@@ -42,9 +42,8 @@ This function validates image input and returns a `Path` object.
 
 - **`image`**: 
     - Optional: `False`
-    - Type: `Path`
-    - A `Path` object pointing to a valid image.
-    - Example: The output of `wal.get_image()`
+    - Type: `string`
+    - A path to an image or a directory.
 - **`cache_dir`**: 
     - Optional: `True`
     - Type: `Path`
@@ -147,9 +146,8 @@ This function takes template files from a directory, substitutes the markers and
 
 - **`image`**: 
     - Optional: `False`
-    - Type: `Path`
-    - A `Path` object pointing to a valid image.
-    - Example: The output of `wal.get_image()`
+    - Type: `string`
+    - A path to an image or a directory.
 
 **Returns:**
 
