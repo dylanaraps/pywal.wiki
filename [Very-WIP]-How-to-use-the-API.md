@@ -9,6 +9,7 @@
     - [wal.set_wallpaper()](#walset_wallpaperimage)
     - [wal.reload_colors()](#walreload_colorsvte-cache_dir)
 - **[Examples](#examples)**
+    - [Simple Example](#simple-example)
 
 
 ## Functions
