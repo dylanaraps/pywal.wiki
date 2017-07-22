@@ -1,7 +1,7 @@
 ## Table of Contents
 
 - **[Functions](#functions)**
-    - [pywal.get_image()](#walget_imageimage-cache_dir)
+    - [pywal.get_image()](#pywalget_imageimage-cache_dir)
     - [pywal.create_pallette()](#pywalcreate_paletteimage-cache_dir-color_count-quiet)
     - [pywal.send_sequences()](#pywalsend_sequencescolors-vte-cache_dir)
     - [pywal.reload_env()](#pywalreload_envcache_dir)
