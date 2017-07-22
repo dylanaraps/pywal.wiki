@@ -29,7 +29,7 @@
     - Optional: `True`
     - Type: `Path`
     - Default: `~/.cache/wal`
-    - Only set it if you'd like to use a different cache location.
+    - Only set this if you'd like to use a different cache location.
 
 **Returns:**
 
@@ -48,7 +48,7 @@ This function validates image input and returns a string containing the full pat
     - Optional: `True`
     - Type: `Path`
     - Default: `~/.cache/wal`
-    - Only set it if you'd like to use a different cache location.
+    - Only set this if you'd like to use a different cache location.
 - **`color_count`**:
     - Optional: `True`
     - Type: `integer`
@@ -82,7 +82,7 @@ This function generates a colorscheme using `imagemagick` and returns a `dict` c
     - Optional: `True`
     - Type: `Path`
     - Default: `~/.cache/wal`
-    - Only set it if you'd like to use a different cache location.
+    - Only set this if you'd like to use a different cache location.
 
 **Returns:**
 
@@ -101,7 +101,7 @@ This function uses a `dict` of colors to apply the colorscheme to every open ter
     - Optional: `True`
     - Type: `Path`
     - Default: `~/.cache/wal`
-    - Only set it if you'd like to use a different cache location.
+    - Only set this if you'd like to use a different cache location.
 
 **Returns:**
 
@@ -129,7 +129,7 @@ This function reloads various programs and imports the colors into the `xrdb`.
     - Optional: `True`
     - Type: `Path`
     - Default: `Uses files included in pywal`
-    - Only set it if you'd like to source templates from a different directory.
+    - Only set this if you'd like to use a different cache location.
 
 **Returns:**
 
@@ -171,7 +171,7 @@ This function takes an image as input and sets the wallpaper.
     - Optional: `True`
     - Type: `Path`
     - Default: `~/.cache/wal`
-    - Only set it if you'd like to use a different cache location.
+    - Only set this if you'd like to use a different cache location.
 
 **Returns:**
 
