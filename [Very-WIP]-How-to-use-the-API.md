@@ -3,7 +3,7 @@
 - **[Functions](#functions)**
     - [pywal.image.get()](#pywalimagegetimg-cache_dir)
     - [pywal.colors.get()](#pywalcolorsgetimg-cache_dir-color_count-notify)
-    - [pywal.colors.file()](#pywalcolorsgetimg-cache_dir-color_count-notify)
+    - [pywal.colors.file()](#pywalcolorsfileinput_file)
     - [pywal.sequences.send()](#pywalsequencessendcolors-vte-cache_dir)
     - [pywal.export.every()](#pywalexporteverycolors-cache_dir)
     - [pywal.export.color()](#pywalexportcolorcolors-export_type-output_file)
