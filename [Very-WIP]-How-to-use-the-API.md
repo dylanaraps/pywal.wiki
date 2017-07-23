@@ -186,25 +186,6 @@ This function takes an image as input and sets the wallpaper.
 This function returns a string with the full path to the current wallpaper.
 
 
-### `pywal.reload.env(cache_dir)`
-
-**Parameters:**
-
-- **`cache_dir`**: 
-    - Optional: `True`
-    - Type: `Path`
-    - Default: `~/.cache/wal`
-    - Only set this if you'd like to use a different cache location.
-
-**Returns:**
-
-N/A
-
-**Purpose:**
-
-This function reloads various programs and imports the colors into the `xrdb`.
-
-
 ### `pywal.reload.colors(vte, cache_dir)`
 
 **Parameters:**
@@ -227,6 +208,25 @@ N/A
 **Purpose:**
 
 This function reapplies the colorscheme to the terminal. Same as `wal -r`.
+
+
+### `pywal.reload.env(cache_dir)`
+
+**Parameters:**
+
+- **`cache_dir`**: 
+    - Optional: `True`
+    - Type: `Path`
+    - Default: `~/.cache/wal`
+    - Only set this if you'd like to use a different cache location.
+
+**Returns:**
+
+N/A
+
+**Purpose:**
+
+This function reloads various programs and imports the colors into the `xrdb`.
 
 
 ## Examples
