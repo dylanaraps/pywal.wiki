@@ -3,6 +3,7 @@
 - **[Functions](#functions)**
     - [pywal.image.get()](#pywalimagegetimg-cache_dir)
     - [pywal.colors.get()](#pywalcolorsgetimg-cache_dir-color_count-notify)
+    - [pywal.colors.file()](#pywalcolorsgetimg-cache_dir-color_count-notify)
     - [pywal.sequences.send()](#pywalsequencessendcolors-vte-cache_dir)
     - [pywal.export.every()](#pywalexporteverycolors-cache_dir)
     - [pywal.export.color()](#pywalexportcolorcolors-export_type-output_file)
@@ -69,6 +70,21 @@ This function validates image input and returns a string containing the full pat
 **Returns:**
 
 This function generates a colorscheme using `imagemagick` and returns a `dict` containing the colors.
+
+
+### `pywal.colors.file(input_file)`
+
+**Parameters:**
+
+- **`input_file`**: 
+    - Optional: `False`
+    - Type: `string`
+    - A path to a `json` file containing a valid scheme..
+    - See this [wiki page](https://github.com/dylanaraps/pywal/wiki/Customization#scripting) for how the file is formatted.
+
+**Returns:**
+
+This function imports a colorscheme from a `json` file.
 
 
 ### `pywal.sequences.send(colors, vte, cache_dir)`
