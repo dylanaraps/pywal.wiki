@@ -229,6 +229,55 @@ N/A
 This function reloads various programs and imports the colors into the `xrdb`.
 
 
+### `pywal.reload.i3()`
+
+**Parameters:**
+
+N/A
+
+**Returns:**
+
+N/A
+
+**Purpose:**
+
+This function reloads `i3`'s configuration.
+
+
+### `pywal.reload.polybar()`
+
+**Parameters:**
+
+N/A
+
+**Returns:**
+
+N/A
+
+**Purpose:**
+
+This function reloads `polybar`'s configuration.
+
+
+## `pywal.reload.xrdb(input_file)`
+
+**Parameters:**
+
+- **`input_file`**: 
+    - Optional: `False`
+    - Type: `Path`
+    - Default: `~/.cache/wal/colors.Xresources`
+    - Which file to read Xresources colors from.
+
+**Returns:**
+
+N/A
+
+**Purpose:**
+
+This function loads an Xresources file into the db.
+
+
 ## Examples
 
 
