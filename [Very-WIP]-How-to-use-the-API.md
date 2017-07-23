@@ -367,15 +367,16 @@ def main():
     pywal.export.every(colors, CACHE_DIR)
 
     # Export individual template files.
-    pywal.export.color(colors, "colors.Xresources", CACHE_DIR)
-    pywal.export.color(colors, "colors.sh", CACHE_DIR)
+    pywal.export.color(colors, "xresources", CACHE_DIR / xresources)
+    pywal.export.color(colors, "shell", CACHE_DIR / colors.bash)
 
     # Reload xrdb, i3 and polybar.
-    pywal.reload.env(CACHE_DIR)
+    pywal.reload.env("/etc/foo/custom.Xresources")
 
     # Reload individual programs.
     pywal.reload.i3()
     pywal.reload.polybar()
+    pywal.reload.xrdb("/etc/foo/custom.Xresources")
 
     # Set the wallpaper.
     pywal.wallpaper.change(image)
