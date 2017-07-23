@@ -451,3 +451,36 @@ def main():
 
 main()
 ```
+
+
+### Example showing colors read from `json` file.
+
+```py
+"""Script showing how to import colors from a json file."""
+import pywal
+
+
+def main():
+    """Main function."""
+    # Read the colors from a `json` file.
+    colors = pywal.colors.file("/home/dylan/test_file.json")
+    image = colors["wallpaper"]
+
+    # Apply the palette to all open terminals.
+    # Second argument is a boolean for VTE terminals.
+    # Set it to true if the terminal you're using is
+    # VTE based. (xfce4-terminal, termite, gnome-terminal.)
+    pywal.sequences.send(colors, vte=False)
+
+    # Export all template files.
+    pywal.export.every(colors)
+
+    # Reload xrdb, i3 and polybar.
+    pywal.reload.env()
+
+    # Set the wallpaper.
+    pywal.wallpaper.change(image)
+
+
+main()
+```
