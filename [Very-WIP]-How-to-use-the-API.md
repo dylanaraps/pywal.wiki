@@ -18,6 +18,7 @@
 - **[Examples](#examples)**
     - [Simple Example](#simple-example)
     - [More Complex Example (Custom cache location)](#more-complex-example-using-custom-cache-location)
+    - [Example showing colors read from `json` file](#example-showing-colors-read-from-json-file)
 
 
 ## Functions
