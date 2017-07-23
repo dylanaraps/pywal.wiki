@@ -1,14 +1,18 @@
 ## Table of Contents
 
 - **[Functions](#functions)**
-    - [pywal.get_image()](#pywalget_imageimg-cache_dir)
-    - [pywal.create_pallette()](#pywalcreate_paletteimg-cache_dir-color_count-quiet)
-    - [pywal.send_sequences()](#pywalsend_sequencescolors-vte-cache_dir)
-    - [pywal.reload_env()](#pywalreload_envcache_dir)
-    - [pywal.export_all()](#pywalexport_allcolors-cache_dir)
-    - [pywal.export()](#pywalexportcolors-file-cache_dir)
-    - [pywal.set_wallpaper()](#pywalset_wallpaperimg)
-    - [pywal.reload_colors()](#pywalreload_colorsvte-cache_dir)
+    - [pywal.image.get()](#pywalget_imageimg-cache_dir)
+    - [pywal.colors.get()](#pywalcreate_paletteimg-cache_dir-color_count-quiet)
+    - [pywal.sequences.send()](#pywalsend_sequencescolors-vte-cache_dir)
+    - [pywal.export.every()](#pywalexport_allcolors-cache_dir)
+    - [pywal.export.color()](#pywalexportcolors-file-cache_dir)
+    - [pywal.wallpaper.change()](#pywalset_wallpaperimg)
+    - [pywal.wallpaper.get()](#pywalset_wallpaperimg)
+    - [pywal.reload.colors()](#pywalreload_colorsvte-cache_dir)
+    - [pywal.reload.env()](#pywalreload_envcache_dir)
+    - [pywal.reload.i3()](#pywalreload_envcache_dir)
+    - [pywal.reload.polybar()](#pywalreload_envcache_dir)
+    - [pywal.reload.xrdb()](#pywalreload_envcache_dir)
 - **[Examples](#examples)**
     - [Simple Example](#simple-example)
     - [More Complex Example (Custom cache location)](#more-complex-example-using-custom-cache-location)
@@ -17,7 +21,7 @@
 ## Functions
 
 
-### `pywal.get_image(img, cache_dir)`
+### `pywal.image.get(img, cache_dir)`
 
 **Parameters:**
 
@@ -37,7 +41,7 @@
 This function validates image input and returns a string containing the full path to the image.
 
 
-### `pywal.create_palette(img, cache_dir, color_count, notify)`
+### `pywal.colors.get(img, cache_dir, color_count, notify)`
 
 **Parameters:**
 
@@ -66,7 +70,7 @@ This function validates image input and returns a string containing the full pat
 This function generates a colorscheme using `imagemagick` and returns a `dict` containing the colors.
 
 
-### `pywal.send_sequences(colors, vte, cache_dir)`
+### `pywal.sequences.send(colors, vte, cache_dir)`
 
 **Parameters:**
 
@@ -94,7 +98,7 @@ N/A
 This function uses a `dict` of colors to apply the colorscheme to every open terminal emulator.
 
 
-### `pywal.reload_env(cache_dir)`
+### `pywal.reload.env(cache_dir)`
 
 **Parameters:**
 
@@ -113,7 +117,7 @@ N/A
 This function reloads various programs and imports the colors into the `xrdb`.
 
 
-### `pywal.export_all(colors, cache_dir)`
+### `pywal.export.every(colors, cache_dir)`
 
 **Parameters:**
 
@@ -136,7 +140,7 @@ N/A
 This function takes template files from a directory, substitutes the markers and exports the file to the `cache_dir`.
 
 
-### `pywal.export(colors, file, cache_dir)`
+### `pywal.export.color(colors, export_type, output_file)`
 
 **Parameters:**
 
@@ -144,17 +148,17 @@ This function takes template files from a directory, substitutes the markers and
     - Optional: `False`
     - Type: `dict`
     - Example: The output of `wal.create_palette()`
-- **`file`**: 
+- **`export_type`**: 
     - Optional: `False`
     - Type: `string`
-    - Values: `colors.css`, `colors-konsole.colorscheme`, `colors.scss`, `colors.Xresources`, `colors.json`, `colors-putty.reg`, `colors.sh`
+    - Values: `css`, `konsole`, `scss`, `xresources`, `json`, `putty`, `shell`
     - Which template file to export.
-    - Example: `pywal.export(colors, "colors.css")`
-- **`cache_dir`**: 
+    - Example: `pywal.export(colors, "css", "/path/to/save_file.css")`
+- **`output_file`**: 
     - Optional: `True`
-    - Type: `Path`
-    - Default: `~/.cache/wal`
-    - Only set it if you'd like to use a different cache location.
+    - Type: `string`
+    - Default: `~/.cache/wal/{template_name}`
+    - Only set it if you'd like to save the templates in a custom location with a different name.
 
 **Returns:**
 
@@ -169,7 +173,7 @@ This function exports the colors in the specified format.
 If you'd like to export in all formats use `pywal.export_all()`.
 
 
-### `pywal.set_wallpaper(image)`
+### `pywal.wallpaper.change(image)`
 
 **Parameters:**
 
@@ -187,7 +191,22 @@ N/A
 This function takes an image as input and sets the wallpaper.
 
 
-### `pywal.reload_colors(vte, cache_dir)`
+### `pywal.wallpaper.get(cache_dir)`
+
+**Parameters:**
+
+- **`cache_dir`**: 
+    - Optional: `True`
+    - Type: `Path`
+    - Default: `~/.cache/wal`
+    - Only set it if you'd like to use a different cache location.
+
+**Returns:**
+
+This function returns a string with the full path to the current wallpaper.
+
+
+### `pywal.reload.colors(vte, cache_dir)`
 
 **Parameters:**
 
