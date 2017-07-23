@@ -226,30 +226,34 @@ def main():
     """Main function."""
     # Validate image and pick a random image if a
     # directory is given below.
-    image = pywal.get_image("/home/dylan/Pictures/Wallpapers/")
+    image = pywal.image.get("/home/dylan/Pictures/Wallpapers/")
 
     # Return a dict with the palette.
     # Set quiet to 'True' to disable notifications.
-    colors = pywal.create_palette(image)
+    colors = pywal.colors.get(image)
 
     # Apply the palette to all open terminals.
     # Second argument is a boolean for VTE terminals.
     # Set it to true if the terminal you're using is
     # VTE based. (xfce4-terminal, termite, gnome-terminal.)
-    pywal.send_sequences(colors, vte=False)
+    pywal.sequences.send(colors, vte=False)
 
     # Export all template files.
-    pywal.export_all(colors)
+    pywal.export.every(colors, cache_dir)
 
     # Export individual template files.
-    pywal.export(colors, "colors.Xresources")
-    pywal.export(colors, "colors.sh")
+    pywal.export.color(colors, "xresources", "/home/dylan/.Xresources")
+    pywal.export.color(colors, "shell", "/home/dylan/colors.sh")
 
     # Reload xrdb, i3 and polybar.
-    pywal.reload_env()
+    pywal.reload.env()
+
+    # Reload individual programs.
+    pywal.reload.i3()
+    pywal.reload.polybar()
 
     # Set the wallpaper.
-    pywal.set_wallpaper(image)
+    pywal.wallpaper.change(image)
 
 
 main()
@@ -278,32 +282,36 @@ def main():
     # CACHE_DIR is an optional argument and is used to check the current
     # wallpaper against the random selection. This prevents shuffling to
     # the identical image when a directory is passed as an argument.
-    image = pywal.get_image("/home/dylan/Pictures/Wallpapers/", CACHE_DIR)
+    image = pywal.image.get("/home/dylan/Pictures/Wallpapers/", CACHE_DIR)
 
     # Return a dict with the palette.
     #
     # The last argument is 'quiet' mode. When set to true, no notifications
     # are displayed.
-    colors = pywal.create_palette(image, CACHE_DIR, COLOR_COUNT)
+    colors = pywal.colors.get(image, CACHE_DIR, COLOR_COUNT)
 
     # Apply the palette to all open terminals.
     # Second argument is a boolean for VTE terminals.
     # Set it to true if the terminal you're using is
     # VTE based. (xfce4-terminal, termite, gnome-terminal.)
-    pywal.send_sequences(colors, False, CACHE_DIR)
+    pywal.sequences.send(colors, False, CACHE_DIR)
 
     # Export all template files.
-    pywal.export_all(colors, CACHE_DIR)
+    pywal.export.every(colors, CACHE_DIR)
 
     # Export individual template files.
-    pywal.export(colors, "colors.Xresources", CACHE_DIR)
-    pywal.export(colors, "colors.sh", CACHE_DIR)
+    pywal.export.color(colors, "colors.Xresources", CACHE_DIR)
+    pywal.export.color(colors, "colors.sh", CACHE_DIR)
 
     # Reload xrdb, i3 and polybar.
-    pywal.reload_env(CACHE_DIR)
+    pywal.reload.env(CACHE_DIR)
+
+    # Reload individual programs.
+    pywal.reload.i3()
+    pywal.reload.polybar()
 
     # Set the wallpaper.
-    pywal.set_wallpaper(image)
+    pywal.wallpaper.change(image)
 
 
 main()
