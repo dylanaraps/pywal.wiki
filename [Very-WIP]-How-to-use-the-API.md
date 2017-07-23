@@ -259,7 +259,7 @@ N/A
 This function reloads `polybar`'s configuration.
 
 
-## `pywal.reload.xrdb(xrdb_file)`
+### `pywal.reload.xrdb(xrdb_file)`
 
 **Parameters:**
 
