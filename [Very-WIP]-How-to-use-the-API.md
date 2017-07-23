@@ -289,7 +289,7 @@ The `dict` of colors that most functions take as input looks like this:
  'colors': {'color0': '#484C6A', 'color1': '#CC95B4', 'color2': '#D09CB9', 'color3': '#C8A4BC', 'color4': '#D3A2BD', 'color5': '#D192C3', 'color6': '#D6A7C1', 'color7': '#C7D5E2', 'color8': '#999999', 'color9': '#CC95B4', 'color10': '#D09CB9', 'color11': '#C8A4BC', 'color12': '#D3A2BD', 'color13': '#D192C3', 'color14': '#D6A7C1', 'color15': '#C7D5E2'}}
 ```
 
-It's a `dict` containing two additional nested `dicts`, one for `special` colors (background, foreground, cursor) and one for the colors `0-XXX`.
+It's a `dict` containing two additional nested `dicts`, one for `special` colors (background, foreground, cursor) and one for the colors `0-XXX`. It also contains a `key/value` for the wallpaper used to generate the scheme.
 
 Here's how the format is represented in `json`:
 
