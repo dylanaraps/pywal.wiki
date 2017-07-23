@@ -318,6 +318,7 @@ def main():
     # Reload individual programs.
     pywal.reload.i3()
     pywal.reload.polybar()
+    pywal.reload.xrdb()
 
     # Set the wallpaper.
     pywal.wallpaper.change(image)
