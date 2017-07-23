@@ -4,6 +4,7 @@
 - [Applying the theme to new terminals](#applying-the-theme-to-new-terminals)
 - [Making the colorscheme persist on reboot](#making-the-colorscheme-persist-on-reboot)
 - [Numbers, garbage and junk is appearing in my terminal]()
+- [Further Reading: --> Customization](https://github.com/dylanaraps/pywal/wiki/Customization)
 
 
 ## How to use `wal`
