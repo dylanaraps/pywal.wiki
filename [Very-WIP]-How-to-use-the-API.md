@@ -210,15 +210,15 @@ N/A
 This function reapplies the colorscheme to the terminal. Same as `wal -r`.
 
 
-### `pywal.reload.env(cache_dir)`
+### `pywal.reload.env(xrdb_file)`
 
 **Parameters:**
 
-- **`cache_dir`**: 
+- **`xrdb_file`**: 
     - Optional: `True`
-    - Type: `Path`
-    - Default: `~/.cache/wal`
-    - Only set this if you'd like to use a different cache location.
+    - Type: `string`
+    - Default: `~/.cache/wal/colors.Xresources`
+    - Which file to read Xresources colors from.
 
 **Returns:**
 
@@ -259,13 +259,13 @@ N/A
 This function reloads `polybar`'s configuration.
 
 
-## `pywal.reload.xrdb(input_file)`
+## `pywal.reload.xrdb(xrdb_file)`
 
 **Parameters:**
 
-- **`input_file`**: 
-    - Optional: `False`
-    - Type: `Path`
+- **`xrdb_file`**: 
+    - Optional: `True`
+    - Type: `string`
     - Default: `~/.cache/wal/colors.Xresources`
     - Which file to read Xresources colors from.
 
