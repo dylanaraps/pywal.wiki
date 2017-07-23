@@ -1,9 +1,9 @@
 ## Table of Contents
 
 - **[Functions](#functions)**
-    - [pywal.image.get()](#pywalget_imageimg-cache_dir)
-    - [pywal.colors.get()](#pywalcreate_paletteimg-cache_dir-color_count-quiet)
-    - [pywal.sequences.send()](#pywalsend_sequencescolors-vte-cache_dir)
+    - [pywal.image.get()](#pywalimagegetimg-cache_dir)
+    - [pywal.colors.get()](#pywalcolorsgetimg-cache_dir-color_count-notify)
+    - [pywal.sequences.send()](#pywalsequencessendcolors-vte-cache_dir)
     - [pywal.export.every()](#pywalexport_allcolors-cache_dir)
     - [pywal.export.color()](#pywalexportcolors-file-cache_dir)
     - [pywal.wallpaper.change()](#pywalset_wallpaperimg)
@@ -97,26 +97,6 @@ N/A
 
 This function uses a `dict` of colors to apply the colorscheme to every open terminal emulator.
 
-
-### `pywal.reload.env(cache_dir)`
-
-**Parameters:**
-
-- **`cache_dir`**: 
-    - Optional: `True`
-    - Type: `Path`
-    - Default: `~/.cache/wal`
-    - Only set this if you'd like to use a different cache location.
-
-**Returns:**
-
-N/A
-
-**Purpose:**
-
-This function reloads various programs and imports the colors into the `xrdb`.
-
-
 ### `pywal.export.every(colors, cache_dir)`
 
 **Parameters:**
@@ -170,7 +150,26 @@ This function exports the colors in the specified format.
 
 **Note:**
 
-If you'd like to export in all formats use `pywal.export_all()`.
+If you'd like to export in all formats use `pywal.export.every()`.
+
+
+### `pywal.reload.env(cache_dir)`
+
+**Parameters:**
+
+- **`cache_dir`**: 
+    - Optional: `True`
+    - Type: `Path`
+    - Default: `~/.cache/wal`
+    - Only set this if you'd like to use a different cache location.
+
+**Returns:**
+
+N/A
+
+**Purpose:**
+
+This function reloads various programs and imports the colors into the `xrdb`.
 
 
 ### `pywal.wallpaper.change(image)`
