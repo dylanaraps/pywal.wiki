@@ -109,7 +109,7 @@ This function uses a `dict` of colors to apply the colorscheme to every open ter
     - Optional: `True`
     - Type: `Path`
     - Default: `~/.cache/wal`
-    - Only set it if you'd like to use a different cache location.
+    - Only set this if you'd like to use a different cache location.
 
 **Returns:**
 
@@ -138,7 +138,7 @@ This function takes template files from a directory, substitutes the markers and
     - Optional: `True`
     - Type: `string`
     - Default: `~/.cache/wal/{template_name}`
-    - Only set it if you'd like to save the templates in a custom location with a different name.
+    - Only set this if you'd like to save the templates in a custom location with a different name.
 
 **Returns:**
 
@@ -179,7 +179,7 @@ This function takes an image as input and sets the wallpaper.
     - Optional: `True`
     - Type: `Path`
     - Default: `~/.cache/wal`
-    - Only set it if you'd like to use a different cache location.
+    - Only set this if you'd like to use a different cache location.
 
 **Returns:**
 
