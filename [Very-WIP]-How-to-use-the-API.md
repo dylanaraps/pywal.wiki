@@ -13,7 +13,7 @@
     - [pywal.reload.i3()](#pywalreloadi3)
     - [pywal.reload.polybar()](#pywalreloadpolybar)
     - [pywal.reload.xrdb()](#pywalreloadxrdbxrdb_file)
-- **[Color `dict` format.]()**
+- **[Color `dict` format.](#color-dict-format)**
 - **[Examples](#examples)**
     - [Simple Example](#simple-example)
     - [More Complex Example (Custom cache location)](#more-complex-example-using-custom-cache-location)
