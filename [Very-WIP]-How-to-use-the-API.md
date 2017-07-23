@@ -4,8 +4,8 @@
     - [pywal.image.get()](#pywalimagegetimg-cache_dir)
     - [pywal.colors.get()](#pywalcolorsgetimg-cache_dir-color_count-notify)
     - [pywal.sequences.send()](#pywalsequencessendcolors-vte-cache_dir)
-    - [pywal.export.every()](#pywalexport_allcolors-cache_dir)
-    - [pywal.export.color()](#pywalexportcolors-file-cache_dir)
+    - [pywal.export.every()](#pywalexporteverycolors-cache_dir)
+    - [pywal.export.color()](#pywalexportcolorcolors-export_type-output_file)
     - [pywal.wallpaper.change()](#pywalset_wallpaperimg)
     - [pywal.wallpaper.get()](#pywalset_wallpaperimg)
     - [pywal.reload.colors()](#pywalreload_colorsvte-cache_dir)
@@ -153,25 +153,6 @@ This function exports the colors in the specified format.
 If you'd like to export in all formats use `pywal.export.every()`.
 
 
-### `pywal.reload.env(cache_dir)`
-
-**Parameters:**
-
-- **`cache_dir`**: 
-    - Optional: `True`
-    - Type: `Path`
-    - Default: `~/.cache/wal`
-    - Only set this if you'd like to use a different cache location.
-
-**Returns:**
-
-N/A
-
-**Purpose:**
-
-This function reloads various programs and imports the colors into the `xrdb`.
-
-
 ### `pywal.wallpaper.change(image)`
 
 **Parameters:**
@@ -203,6 +184,25 @@ This function takes an image as input and sets the wallpaper.
 **Returns:**
 
 This function returns a string with the full path to the current wallpaper.
+
+
+### `pywal.reload.env(cache_dir)`
+
+**Parameters:**
+
+- **`cache_dir`**: 
+    - Optional: `True`
+    - Type: `Path`
+    - Default: `~/.cache/wal`
+    - Only set this if you'd like to use a different cache location.
+
+**Returns:**
+
+N/A
+
+**Purpose:**
+
+This function reloads various programs and imports the colors into the `xrdb`.
 
 
 ### `pywal.reload.colors(vte, cache_dir)`
