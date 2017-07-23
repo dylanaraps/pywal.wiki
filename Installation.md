@@ -15,7 +15,7 @@
 ### Dependencies
 
 - `linux`
-- `python 3.6`
+- `python 3.6+`
 - `imagemagick`
     - Colorscheme generation.
 - `xfce`, `gnome`, `cinnamon`, `mate`
