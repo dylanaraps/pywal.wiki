@@ -5,8 +5,6 @@
 - [Numbers, garbage and junk is appearing in my terminal]()
 
 
-**NOTE:** If you get junk or numbers printed in your terminal, add `-t` to all of your `wal` commands.
-
 ## Applying the theme to new terminals
 
 `wal` only applies the new colors to the currently open terminals. Any new terminal windows you open won't use the new theme unless you add a single line to your shell's start up file.
