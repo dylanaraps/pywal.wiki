@@ -13,6 +13,7 @@
     - [pywal.reload.i3()](#pywalreloadi3)
     - [pywal.reload.polybar()](#pywalreloadpolybar)
     - [pywal.reload.xrdb()](#pywalreloadxrdbxrdb_file)
+- **[Color `dict` format.]()**
 - **[Examples](#examples)**
     - [Simple Example](#simple-example)
     - [More Complex Example (Custom cache location)](#more-complex-example-using-custom-cache-location)
@@ -276,6 +277,49 @@ N/A
 **Purpose:**
 
 This function loads an Xresources file into the db.
+
+
+## Color `dict` format.
+
+The `dict` of colors that most functions take as input looks like this:
+
+```py
+{'wallpaper': '/home/dylan/Pictures/Wallpapers/022.png', 'special': {'background': '#484C6A', 'foreground': '#C7D5E2', 'cursor': '#C7D5E2'}, 'colors': {'color0': '#484C6A', 'color1': '#CC95B4', 'color2': '#D09CB9', 'color3': '#C8A4BC', 'color4': '#D3A2BD', 'color5': '#D192C3', 'color6': '#D6A7C1', 'color7': '#C7D5E2', 'color8': '#999999', 'color9': '#CC95B4', 'color10': '#D09CB9', 'color11': '#C8A4BC', 'color12': '#D3A2BD', 'color13': '#D192C3', 'color14': '#D6A7C1', 'color15': '#C7D5E2'}}
+```
+
+It's a `dict` containing two additional nested `dicts`, one for `special` colors (background, foreground, cursor) and one for the colors `0-XXX`.
+
+Here's how the format is represented in `json`:
+
+```json
+{
+    "wallpaper": "{wallpaper}",
+
+    "special": {
+        "background": "{background}",
+        "foreground": "{foreground}",
+        "cursor": "{cursor}"
+    },
+    "colors": {
+        "color0": "{color0}",
+        "color1": "{color1}",
+        "color2": "{color2}",
+        "color3": "{color3}",
+        "color4": "{color4}",
+        "color5": "{color5}",
+        "color6": "{color6}",
+        "color7": "{color7}",
+        "color8": "{color8}",
+        "color9": "{color9}",
+        "color10": "{color10}",
+        "color11": "{color11}",
+        "color12": "{color12}",
+        "color13": "{color13}",
+        "color14": "{color14}",
+        "color15": "{color15}"
+    }
+}
+```
 
 
 ## Examples
