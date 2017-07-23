@@ -10,9 +10,9 @@
     - [pywal.wallpaper.get()](#pywalwallpapergetcache_dir)
     - [pywal.reload.colors()](#pywalreloadcolorsvte-cache_dir)
     - [pywal.reload.env()](#pywalreloadenvcache_dir)
-    - [pywal.reload.i3()](#pywalreload_envcache_dir)
-    - [pywal.reload.polybar()](#pywalreload_envcache_dir)
-    - [pywal.reload.xrdb()](#pywalreload_envcache_dir)
+    - [pywal.reload.i3()](#pywalreloadi3)
+    - [pywal.reload.polybar()](#pywalreloadpolybar)
+    - [pywal.reload.xrdb()](#pywalreloadxrdbinput_file)
 - **[Examples](#examples)**
     - [Simple Example](#simple-example)
     - [More Complex Example (Custom cache location)](#more-complex-example-using-custom-cache-location)
