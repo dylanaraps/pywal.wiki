@@ -71,6 +71,8 @@ This function validates image input and returns a string containing the full pat
 
 This function generates a colorscheme using `imagemagick` and returns a `dict` containing the colors.
 
+See: **[Color `dict` format.](#color-dict-format)**
+
 
 ### `pywal.colors.file(input_file)`
 
@@ -85,6 +87,8 @@ This function generates a colorscheme using `imagemagick` and returns a `dict` c
 **Returns:**
 
 This function imports the colorscheme from a `json` file and returns a `dict` useable with the rest of the api.
+
+See: **[Color `dict` format.](#color-dict-format)**
 
 
 ### `pywal.sequences.send(colors, vte, cache_dir)`
