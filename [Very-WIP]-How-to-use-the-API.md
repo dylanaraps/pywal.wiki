@@ -84,7 +84,7 @@ This function generates a colorscheme using `imagemagick` and returns a `dict` c
 
 **Returns:**
 
-This function imports a colorscheme from a `json` file.
+This function imports the colorscheme from a `json` file and returns a `dict` useable with the rest of the api.
 
 
 ### `pywal.sequences.send(colors, vte, cache_dir)`
