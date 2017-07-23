@@ -1,12 +1,12 @@
 ## Table of Contents
 
-- [Usage](#usage)
+- [How to use `wal`](#how-to-use-wal)
 - [Applying the theme to new terminals](#applying-the-theme-to-new-terminals)
 - [Making the colorscheme persist on reboot](#making-the-colorscheme-persist-on-reboot)
 - [Numbers, garbage and junk is appearing in my terminal]()
 
 
-## Usage
+## How to use `wal`
 
 Run `wal` and point it to either a directory (`wal -i "path/to/dir"`) or an image (`wal -i "/path/to/img.jpg"`) and that's all. `wal` will change your wallpaper for you and also set your terminal colors.
 
