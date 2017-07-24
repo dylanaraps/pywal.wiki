@@ -17,7 +17,7 @@ Another customization example is a custom script I've created called `wal-set` \
 - **[Taskbars](#taskbars)**
     - [polybar](#polybar)
     - [lemonbar](#lemonbar)
-- **[Terminal Emulators](terminal-emulators)**
+- **[Terminal Emulators](#terminal-emulators)**
     - [konsole](#konsole)
     - [PuTTY](#putty)
     - [Terminal.sexy](#terminalsexy)
