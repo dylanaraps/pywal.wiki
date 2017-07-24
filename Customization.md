@@ -45,6 +45,11 @@ To use `wal` with `GTK2` applications you'll need to do the following:
 4. Set your system GTK theme to `Flatabulous-wal`.
 5. `wal` should now reload your GTK theme everytime you run it.
 
+**Caveats:**
+
+- `Python 2` must be installed to reload the GTK theme on the fly.
+    - The reload script requires `send_clientmessage_toall()` which isn't available in the `Python 3` GTK/Gdk libraries.
+
 Note: You'll need to use the `git` version to use this. A regular release will be made later this week containing this feature.
 
 
