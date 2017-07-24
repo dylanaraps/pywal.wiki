@@ -2,25 +2,35 @@
 
 Another customization example is a custom script I've created called `wal-set` \[1\]. This script uses the exported `colors.sh` file to apply the colors to my `lemonbar`, `dunst` and `startpage`. The script is executed using `wal`'s `-o` flag (`wal -i img.png -o wal-set`).
 
+
 \[1\] https://github.com/dylanaraps/bin/blob/master/wal-set
 
 ## Table of Contents
 
-* [i3](#i3)
-* [rofi](#rofi)
-* [vim](#vim)
-* [Emacs](#emacs)
-* [polybar](#polybar)
-* [konsole](#konsole)
-* [Shell Variables](#shell-variables)
-* [SCSS variables](#scss-variables)
-* [CSS variables](#css-variables)
-* [PuTTY](#putty)
-* [Scripting](#scripting)
-* [Terminal.sexy](#terminalsexy)
+- **[Window Managers](#window-managers)**
+    - [i3](#i3)
+- **[Application Launchers](#application-launchers)**
+    - [rofi](#rofi)
+- **[Text Editors](#text-editors)**
+    - [vim](#vim)
+    - [Emacs](#emacs)
+- **[Taskbars](#taskbars)**
+    - [polybar](#polybar)
+    - [lemonbar](#lemonbar)
+- **[Terminal Emulators]**
+    - [konsole](#konsole)
+    - [PuTTY](#putty)
+    - [Terminal.sexy](#terminalsexy)
+- **[Scripting Files]**
+    - [Shell Variables](#shell-variables)
+    - [SCSS variables](#scss-variables)
+    - [CSS variables](#css-variables)
+    - [JSON file](#json-file)
 
 
-## i3
+## Window Managers
+
+### i3
 
 To use `wal` with i3 you have to make some modifications to your i3 config file.
 
@@ -51,12 +61,16 @@ bindsym $mod+d exec dmenu_run -nb "$fg" -nf "$bg" -sb "$bg" -sf "$fg"
 ```
 
 
-## rofi
+## Application Launchers
+
+### rofi
 
 `wal` updates rofi's colors for you out of the box, automatically.
 
 
-## vim
+## Text Editors
+
+### vim
 
 I've created a vim colorscheme for use with with the colors `wal` generates and you can install it using any vim package manager. The colorscheme uses your terminal colors so it'll adapt to the colorscheme changes automatically.
 
@@ -71,12 +85,15 @@ Plug 'dylanaraps/wal.vim'
 colorscheme wal
 ```
 
-## Emacs
+### Emacs
 
 Install [this package](https://github.com/cqql/xresources-theme), which will make Emacs use your X environment's colors instead of its default colors.
 
 
-## polybar
+## Taskbars
+
+
+### polybar
 
 Polybar can read colors from `Xresources` to set the bar's colors.
 
@@ -88,12 +105,27 @@ bg = ${xrdb:color2}
 ```
 
 
-## Konsole
+## Terminal Emulators
+
+### Konsole
 
 `wal` generates a Konsole colorscheme that can be imported into Konsole. The file is called `colors-konsole.colorscheme` and is located in the cache folder.
 
 
-## Shell Variables
+### PuTTY
+
+`wal` also exports the colors so they can be used with PuTTY. After running `wal`, a file will be created (`$HOME/.cache/wal/colors-putty.reg`) that can be executed on a Windows machine to create a new PuTTY session with the generated colors. Once the file is executed, you can select `Wal` from the *Saved Sessions* list.
+
+
+### Terminal.sexy
+
+You can import `wal`'s colors into Terminal.sexy by copy-pasting the contents of the `colors.Xresources` file located in the cache directory.
+
+
+## Scripting Files
+
+
+### Shell Variables
 
 `wal` also exports the colorscheme as a list of shell variables that you can source for use in scripts and the shell.
 
@@ -124,7 +156,7 @@ lemonbar -B "$color7" -F "$color0"
 ```
 
 
-## SCSS variables
+### SCSS variables
 
 `wal` also exports the colorscheme as SCSS variables for use in webpages. I'm using this feature to update my startpage with the new colors dynamically.
 
@@ -151,7 +183,7 @@ a {
 ```
 
 
-## CSS variables
+### CSS variables
 
 `wal` also exports the colors as CSS variables for use with Stylish or userChrome.css.
 
@@ -171,16 +203,12 @@ Example CSS:
 
 ```
 
-## PuTTY
 
-`wal` also exports the colors so they can be used with PuTTY. After running `wal`, a file will be created (`$HOME/.cache/wal/colors-putty.reg`) that can be executed on a Windows machine to create a new PuTTY session with the generated colors. Once the file is executed, you can select `Wal` from the *Saved Sessions* list.
+## JSON File
 
+`wal` also exports the colors in `json`. This is helpful when you want use the colors in another script.
 
-## Scripting
-
-`wal` also exports the colors in a json. This is helpful when you want use the colors in another script.
-
-The file is called `colors.json` and contains the hex colors for `background`, `foreground` and `cursor` as well as the colors `0-15`.
+The file is called `colors.json` and contains the wallpaper, hex colors for `background`, `foreground` and `cursor` as well as the colors `0-15`.
 
 Example `colors.json` file:
 
@@ -213,8 +241,3 @@ Example `colors.json` file:
     }
 }
 ```
-
-
-## Terminal.sexy
-
-You can import `wal`'s colors into Terminal.sexy by copy-pasting the contents of the `colors.Xresources` file located in the cache directory.
