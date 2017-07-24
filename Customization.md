@@ -1,4 +1,4 @@
-`wal` can be extended to support a wide range of programs and applications through the use of scripting or colorscheme files in generates. For example: The `colors.css` file allows you to use the generated colors in your `css` files to update your startpage's colors on the fly.
+`wal` can be extended to support a wide range of programs and applications through the use of scripting or colorscheme files it generates. For example: The `colors.css` file allows you to use the generated colors in your `css` files to update your startpage's colors on the fly.
 
 Another customization example is a custom script I've created called `wal-set` \[1\]. This script uses the exported `colors.sh` file to apply the colors to my `lemonbar`, `dunst` and `startpage`. The script is executed using `wal`'s `-o` flag (`wal -i img.png -o wal-set`).
 
