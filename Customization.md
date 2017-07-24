@@ -17,11 +17,11 @@ Another customization example is a custom script I've created called `wal-set` \
 - **[Taskbars](#taskbars)**
     - [polybar](#polybar)
     - [lemonbar](#lemonbar)
-- **[Terminal Emulators]**
+- **[Terminal Emulators](terminal-emulators)**
     - [konsole](#konsole)
     - [PuTTY](#putty)
     - [Terminal.sexy](#terminalsexy)
-- **[Scripting Files]**
+- **[Scripting Files](#scripting-files)**
     - [Shell Variables](#shell-variables)
     - [SCSS variables](#scss-variables)
     - [CSS variables](#css-variables)
