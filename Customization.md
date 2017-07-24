@@ -68,6 +68,32 @@ bindsym $mod+d exec dmenu_run -nb "$fg" -nf "$bg" -sb "$bg" -sf "$fg"
 `wal` updates rofi's colors for you out of the box, automatically.
 
 
+### dmenu
+
+You can use `dmenu`'s launch flags to style the colors dynamically.
+
+As an alias in your `.bashrc`, `.zshrc` etc:
+
+```sh
+# Import the colors.
+. "${HOME}/.cache/wal/colors.sh"
+
+# Create the alias.
+alias dmen='dmenu_run -nb "$color0" -nf "$color15" -sb "$color1" -sf "$color15"'
+```
+
+As a separate script (`dmen.sh`):
+
+```sh
+#!/bin/sh
+
+# Import the colors
+. "${HOME}/.cache/wal/colors.sh"
+
+dmenu_run -nb "$color0" -nf "$color15" -sb "$color1" -sf "$color15"
+```
+
+
 ## Text Editors
 
 ### vim
