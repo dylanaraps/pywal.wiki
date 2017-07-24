@@ -261,7 +261,7 @@ Example CSS:
 
 `wal` also exports the colors in `json`. This is helpful when you want use the colors in another script.
 
-The file is called `colors.json` and contains the wallpaper, hex colors for `background`, `foreground` and `cursor` as well as the colors `0-15`.
+The file is called `colors.json` and is located in the cache directory. (`~/.cache/wal`). The file contains the wallpaper, hex colors for `background`, `foreground` and `cursor` as well as the colors `0-15`.
 
 Example `colors.json` file:
 
