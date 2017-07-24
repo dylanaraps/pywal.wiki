@@ -7,6 +7,8 @@ Another customization example is a custom script I've created called `wal-set` \
 
 ## Table of Contents
 
+- **[System Themes](#system-themes)**
+    - [GTK2](#gtk2)
 - **[Window Managers](#window-managers)**
     - [i3](#i3)
 - **[Application Launchers](#application-launchers)**
@@ -27,6 +29,23 @@ Another customization example is a custom script I've created called `wal-set` \
     - [SCSS variables](#scss-variables)
     - [CSS variables](#css-variables)
     - [JSON file](#json-file)
+
+
+## System Themes
+
+
+### GTK2
+
+To use `wal` with `GTK2` applications you'll need to do the following:
+
+1. Download my fork of Flatabulous.
+    - https://github.com/dylanaraps/Flatabulous-wal ([direct download](https://github.com/dylanaraps/Flatabulous-wal/archive/master.zip))
+2. Copy the theme to `~/.themes`.
+3. Rename the theme to `Flatabulous-wal`.
+4. Set your system GTK theme to `Flatabulous-wal`.
+5. `wal` should now reload your GTK theme everytime you run it.
+
+Note: You'll need to use the `git` version to use this. A regular release will be made later this week containing this feature.
 
 
 ## Window Managers
