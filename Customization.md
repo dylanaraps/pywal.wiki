@@ -122,13 +122,29 @@ Install [this package](https://github.com/cqql/xresources-theme), which will mak
 
 ### polybar
 
-Polybar can read colors from `Xresources` to set the bar's colors.
+Polybar can read colors from `Xresources` to set the bar's colors. `wal` will also reload your config file for you  automatically if it detects that `polybar` is running.
 
 Example:
 
 ```vim
 fg = ${xrdb:color7}
 bg = ${xrdb:color2}
+```
+
+
+### lemonbar
+
+You can use `lemonbar`'s launch flags to style the colors dynamically. For a real world example you can take a look at my [bar script](https://github.com/dylanaraps/bin/blob/master/bar).
+
+In your `lemonbar` script:
+
+```sh
+#!/bin/sh
+
+# Import the colors
+. "${HOME}/.cache/wal/colors.sh"
+
+lemonbar -B "$color0" -F "$color8" # Other flags here.
 ```
 
 
