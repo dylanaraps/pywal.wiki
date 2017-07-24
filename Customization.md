@@ -176,7 +176,7 @@ Example:
 
 ```sh
 # Add this line to your .bashrc or a shell script.
-source "$HOME/.cache/wal/colors.sh"
+. "~/.cache/wal/colors.sh"
 
 ```
 
@@ -196,6 +196,16 @@ dylan ~ >echo "$wallpaper"
 
 # lemonbar example
 lemonbar -B "$color7" -F "$color0"
+```
+
+In a script:
+
+```sh
+#!/bin/sh
+
+. "~/.cache/wal/colors.sh"
+
+printf "%s\n" "$color0"
 ```
 
 
