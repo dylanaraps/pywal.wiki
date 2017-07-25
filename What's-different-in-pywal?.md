@@ -21,8 +21,6 @@ This Wiki page will list the differences between both `pywal` and `wal` to clear
 
 **Args**
 
-- Removed `-a`.
-    - This only worked in `URxvt`.
 - Removed `-x`.
     - This arg is no longer needed as colorscheme files now map to `0-15` by default.
 - Relative paths now work in arguments. (`wal -i .`, `wal -i ../img.png`)
