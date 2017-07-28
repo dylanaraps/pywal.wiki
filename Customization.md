@@ -269,16 +269,18 @@ Example CSS:
 
 ```css
 /* Import the CSS file.
-   NOTE: This must be at line 1 of your stylesheet. */
+   Change 'dylan' to your username. */
 @import url('file:///home/dylan/.cache/wal/colors.css');
 
 /* Use the variables */
 #nav-bar {
-    background-image: url(var(--wallpaper));
-    background-color: var(--color3) !important;
-    color: var(--color7) !important;
+  background-image: var(--wallpaper);
+  color: var(--color7) !important;
 }
 
+h1 {
+  background-color: var(--color3);
+}
 ```
 
 
