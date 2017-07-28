@@ -47,6 +47,8 @@ To use `wal` with `GTK2` applications you'll need to do the following:
 
 **Caveats:**
 
+- The theme uses `gtk-engine-murrine`.
+    - Make sure it's installed to use all theme features.
 - `Python 2` must be installed to reload the GTK theme on the fly.
     - The reload script requires `send_clientmessage_toall()` which isn't available in the `Python 3` GTK/Gdk libraries.
 
