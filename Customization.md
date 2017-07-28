@@ -43,7 +43,8 @@ To use `wal` with `GTK2` applications you'll need to do the following:
 2. Copy the theme to `~/.themes`.
 3. Rename the theme to `Flatabulous-wal`.
 4. Set your system GTK theme to `Flatabulous-wal`.
-5. `wal` should now reload your GTK theme everytime you run it.
+5. Run `wal` to create the initial theme color file.
+6. `wal` should now reload your GTK theme everytime you run it.
 
 **Caveats:**
 
