@@ -271,7 +271,7 @@ Example CSS:
 ```css
 /* Import the CSS file.
    NOTE: This must be at line 1 of your stylesheet. */
-@import url('file:///home/dylan/.cache/wal/colors.css')
+@import url('file:///home/dylan/.cache/wal/colors.css');
 
 /* Use the variables */
 #nav-bar {
