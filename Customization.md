@@ -17,7 +17,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [dmenu](#dmenu)
 - **[Text Editors](#text-editors)**
     - [vim](#vim)
-    - [Emacs](#emacs)
+    - [emacs](#emacs)
 - **[Taskbars](#taskbars)**
     - [polybar](#polybar)
     - [lemonbar](#lemonbar)
@@ -155,9 +155,11 @@ Plug 'dylanaraps/wal.vim'
 colorscheme wal
 ```
 
-### Emacs
+### emacs
 
 Install [this package](https://github.com/cqql/xresources-theme), which will make Emacs use your X environment's colors instead of its default colors.
+
+Note: There's an ongoing discussion in [#43](https://github.com/dylanaraps/pywal/pull/43) about making Emacs change colors on the fly.
 
 
 ## Taskbars
