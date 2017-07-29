@@ -40,7 +40,6 @@ If your terminal's background color is now red, your terminal should work with `
 **Terminals that DON'T work with `wal`.**
 
 - Konsole. [#24](https://github.com/dylanaraps/pywal/issues/24)
-- Alacritty. [#37](https://github.com/dylanaraps/pywal/issues/37)
 - Iterm. [#48](https://github.com/dylanaraps/pywal/issues/48)
 - Hyper.
 - Terminal.app.
