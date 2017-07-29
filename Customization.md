@@ -31,7 +31,7 @@ Another customization example is a custom script I've created called `wal-set` \
 - **[Scripting Files](#scripting-files)**
     - [Shell Variables](#shell-variables)
     - [JSON file](#json-file)
-    - [YAML file]#(yaml-file)
+    - [YAML file](#yaml-file)
 
 
 ## System Themes
