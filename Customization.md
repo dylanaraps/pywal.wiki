@@ -11,6 +11,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [GTK2](#gtk2)
 - **[Window Managers](#window-managers)**
     - [i3](#i3)
+    - [bspwm](#bspwm)
 - **[Application Launchers](#application-launchers)**
     - [rofi](#rofi)
     - [dmenu](#dmenu)
@@ -66,10 +67,10 @@ Example:
 
 ```sh
 # Set colors from Xresources
-# Change 'color7' and 'color2' to whatever colors you want i3 to use
+# Change 'color7' and 'color2' to whatever colors you want i3 to use 
 # from the generated scheme.
 # NOTE: The '#f0f0f0' in the lines below is the color i3 will use if
-# it fails to get colors from Xresources for some reason.
+# it fails to get colors from Xresources.
 set_from_resource $fg i3wm.color7 #f0f0f0
 set_from_resource $bg i3wm.color2 #f0f0f0
 
@@ -84,6 +85,24 @@ client.background       $bg
 
 # PROTIP: You can also dynamically set dmenu's colors this way:
 bindsym $mod+d exec dmenu_run -nb "$fg" -nf "$bg" -sb "$bg" -sf "$fg"
+```
+
+
+### bspwm
+
+The `bpswmrc` file is a shell script which makes using `wal`'s colors easy!
+
+```sh
+# bspwmrc
+
+# source the colors.
+. "${HOME}/.cache/wal/colors.sh"
+
+# Set the border colors.
+bspc config normal_border_color "$color1"
+bspc config active_border_color "$color2"
+bspc config focused_border_color "$color15"
+bspc config presel_border_color "$color1"
 ```
 
 
