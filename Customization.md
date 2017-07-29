@@ -31,6 +31,7 @@ Another customization example is a custom script I've created called `wal-set` \
 - **[Scripting Files](#scripting-files)**
     - [Shell Variables](#shell-variables)
     - [JSON file](#json-file)
+    - [YAML file]#(yaml-file)
 
 
 ## System Themes
@@ -343,4 +344,42 @@ Example `colors.json` file:
         "color15": "#F8F8F8"
     }
 }
+```
+
+
+### YAML File
+
+
+`wal` also exports the colors in `yml`. This is helpful when you want use the colors in another script.
+
+The file is called `colors.yml` and is located in the cache directory. (`~/.cache/wal`). The file contains the wallpaper, hex colors for `background`, `foreground` and `cursor` as well as the colors `0-15`.
+
+Example `colors.yml` file:
+
+
+```yml
+wallpaper: "/home/dylan/Pictures/Wallpapers/010.jpg"
+
+special:
+    background: "#2b454c"
+    foreground: "#D2E2D0"
+    cursor: "#D2E2D0"
+
+colors:
+    color0: "#2b454c"
+    color": "#9AA2A7"
+    color2: "#D4B2AF"
+    color3: "#C2BFBF"
+    color4: "#B5CBC9"
+    color5: "#CFD1CA"
+    color6: "#F1C9CB"
+    color7: "#D2E2D0"
+    color8: "#757575"
+    color9: "#9AA2A7"
+    color10: "#D4B2AF"
+    color11: "#C2BFBF"
+    color12: "#B5CBC9"
+    color13: "#CFD1CA"
+    color14: "#F1C9CB"
+    color15: "#D2E2D0"
 ```
