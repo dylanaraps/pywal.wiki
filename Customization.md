@@ -234,6 +234,31 @@ h1 {
 ```
 
 
+### SCSS variables
+
+`wal` also exports the colorscheme as SCSS variables for use in webpages. I'm using this feature to update my startpage with the new colors dynamically.
+
+Example:
+
+```scss
+// Example .scss file
+
+// Import Colors
+@import '/home/dylan/.cache/wal/colors.scss';
+
+body {
+  background: $background;
+  color: $foreground;
+}
+
+main {
+  background-image: url($wallpaper);
+}
+
+a {
+  color: $color4;
+}
+```
 
 
 ## Scripting Files
