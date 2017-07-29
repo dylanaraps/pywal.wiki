@@ -93,8 +93,6 @@ bindsym $mod+d exec dmenu_run -nb "$fg" -nf "$bg" -sb "$bg" -sf "$fg"
 The `bpswmrc` file is a shell script which makes using `wal`'s colors easy!
 
 ```sh
-# bspwmrc
-
 # source the colors.
 . "${HOME}/.cache/wal/colors.sh"
 
