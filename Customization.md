@@ -25,10 +25,11 @@ Another customization example is a custom script I've created called `wal-set` \
     - [konsole](#konsole)
     - [PuTTY](#putty)
     - [Terminal.sexy](#terminalsexy)
+- **[Web Files](#web-files)**
+    - [CSS variables](#css-variables)
+    - [SCSS variables](#scss-variables)
 - **[Scripting Files](#scripting-files)**
     - [Shell Variables](#shell-variables)
-    - [SCSS variables](#scss-variables)
-    - [CSS variables](#css-variables)
     - [JSON file](#json-file)
 
 
@@ -207,6 +208,34 @@ lemonbar -B "$color0" -F "$color8" # Other flags here.
 You can import `wal`'s colors into Terminal.sexy by copy-pasting the contents of the `colors.Xresources` file located in the cache directory.
 
 
+## Web Files
+
+
+### CSS variables
+
+`wal` also exports the colors as CSS variables for use with Stylish or userChrome.css.
+
+Example CSS:
+
+```css
+/* Import the CSS file.
+   Change 'dylan' to your username. */
+@import url('file:///home/dylan/.cache/wal/colors.css');
+
+/* Use the variables */
+#nav-bar {
+  background-image: var(--wallpaper);
+  color: var(--color7) !important;
+}
+
+h1 {
+  background-color: var(--color3);
+}
+```
+
+
+
+
 ## Scripting Files
 
 
@@ -248,56 +277,6 @@ In a script:
 . "~/.cache/wal/colors.sh"
 
 printf "%s\n" "$color0"
-```
-
-
-### SCSS variables
-
-`wal` also exports the colorscheme as SCSS variables for use in webpages. I'm using this feature to update my startpage with the new colors dynamically.
-
-Example:
-
-```scss
-// Example .scss file
-
-// Import Colors
-@import '/home/dylan/.cache/wal/colors.scss';
-
-body {
-  background: $background;
-  color: $foreground;
-}
-
-main {
-  background-image: url($wallpaper);
-}
-
-a {
-  color: $color4;
-}
-```
-
-
-### CSS variables
-
-`wal` also exports the colors as CSS variables for use with Stylish or userChrome.css.
-
-Example CSS:
-
-```css
-/* Import the CSS file.
-   Change 'dylan' to your username. */
-@import url('file:///home/dylan/.cache/wal/colors.css');
-
-/* Use the variables */
-#nav-bar {
-  background-image: var(--wallpaper);
-  color: var(--color7) !important;
-}
-
-h1 {
-  background-color: var(--color3);
-}
 ```
 
 
