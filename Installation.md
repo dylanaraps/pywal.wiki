@@ -51,7 +51,7 @@ If your terminal's background color is now red, your terminal should work with `
 ### Pip install
 
 ```sh
-pip install pywal
+pip3 install --user pywal
 ```
 
 
@@ -60,7 +60,7 @@ pip install pywal
 ```sh
 git clone https://github.com/dylanaraps/pywal
 cd pywal
-pip install .
+pip3 install --user .
 ```
 
 
