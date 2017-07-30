@@ -33,9 +33,11 @@ This Wiki page will list the differences between both `pywal` and `wal` to clear
 - Removed `xprop` dependency.
 
 
+
 **Export formats**
 
 - Exports colors in `json`.
+- Exports colors in `yaml`.
 - Exports colors as Konsole colorschemes.
 - Exports `xclock` colors.
 
