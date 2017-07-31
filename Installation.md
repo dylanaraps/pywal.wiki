@@ -14,7 +14,7 @@
 
 ### Dependencies
 
-- `linux`
+- `linux` or `macOS (iTerm2)`
 - `python 3.6+`
 - `imagemagick`
     - Colorscheme generation.
@@ -40,7 +40,6 @@ If your terminal's background color is now red, your terminal should work with `
 **Terminals that DON'T work with `wal`.**
 
 - Konsole. [#24](https://github.com/dylanaraps/pywal/issues/24)
-- Iterm. [#48](https://github.com/dylanaraps/pywal/issues/48)
 - Hyper.
 - Terminal.app.
 - Terminology. [#50](https://github.com/dylanaraps/pywal/issues/50)
