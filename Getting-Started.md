@@ -4,6 +4,7 @@
 - [Applying the theme to new terminals](#applying-the-theme-to-new-terminals)
 - [Making the colorscheme persist on reboot](#making-the-colorscheme-persist-on-reboot)
 - [Numbers, garbage and junk is appearing in my terminal](#numbers-garbage-and-junk-is-appearing-in-my-terminal)
+- [Using a custom wallpaper setter](#using-a-custom-wallpaper-setter)
 - [Further Reading: --> Customization](https://github.com/dylanaraps/pywal/wiki/Customization)
 
 
@@ -71,3 +72,29 @@ wal -i "$(< "${HOME}/.cache/wal/wal")"
 This issue occurs in all VTE based terminals (`xfce4-terminal`, `gnome-terminal`, `termite` etc) and is caused by these terminals not supporting one of the color changing sequences. You can easily fix the issue by adding `-t` to all of your `wal` commands.
 
 The `-t` command disables the problem sequence and therefore stops the junk from being printed.
+
+
+## Using a custom wallpaper setter
+
+`wal` will detect which wallpaper setter you have installed and use it with the `fill` mode to set the wallpaper. If you'd like to override this and use either your own setter, a different mode or some different commandline flags you can do the following:
+
+```sh
+# -n tells `wal` to skip setting the wallpaper.
+wal -i img.jpg -n
+
+# Using feh to tile the wallpaper now.
+# We grab the wallpaper location from wal's cache so 
+# that this works even when a directory is passed.
+feh --bg-tile "$(< "~/.cache/wal/wal")"  
+
+
+# You can create a function for this in your shellrc (.bashrc, .zshrc).
+wal-tile() {
+    wal -n -i "$@"
+    feh --bg-tile "$(< "${HOME}/.cache/wal/wal")"
+}
+
+# Usage:
+wal-tile "~/Pictures/wall.jpg"
+wal-tile "~/Pictures/tiles"
+```
