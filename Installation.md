@@ -67,4 +67,4 @@ pip3 install --user .
 
 #### Arch Linux
 
-`pywal` is available on the AUR as `python-pywal`.
+`pywal` is available on the AUR as `python-pywal` or `python-pywal-git`.
