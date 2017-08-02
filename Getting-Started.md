@@ -73,7 +73,7 @@ This issue occurs in all VTE based terminals (`xfce4-terminal`, `gnome-terminal`
 
 The `-t` command disables the problem sequence and therefore stops the junk from being printed.
 
-**Note:** This issue caused by this 10 year old VTE bug: https://bugzilla.gnome.org/show_bug.cgi?id=403130
+**Note:** This issue is caused by this 10 year old VTE bug: https://bugzilla.gnome.org/show_bug.cgi?id=403130
 
 
 ## Using a custom wallpaper setter
