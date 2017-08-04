@@ -1,5 +1,9 @@
 This Wiki page will list the differences between both `pywal` and `wal` to clear some confusion between the versions.
 
+**OS**
+
+- Supports macOS (iTerm2 only)
+
 
 **General**
 
