@@ -13,9 +13,9 @@
 Run `wal` and point it to either a directory (`wal -i "path/to/dir"`) or an image (`wal -i "/path/to/img.jpg"`) and that's all. `wal` will change your wallpaper for you and also set your terminal colors.
 
 ```sh
-usage: wal [-h] [-a "alpha"] [-c] [-i "/path/to/img.jpg"]
+usage: wal [-h] [-a "alpha"] [-b background] [-c] [-i "/path/to/img.jpg"]
            [-f "/path/to/colorscheme/file"] [-n] [-o "script_name"] [-q] [-r]
-           [-t] [-v]
+           [-R] [-t] [-v] [-e]
 
 wal - Generate colorschemes on the fly
 
@@ -23,6 +23,7 @@ optional arguments:
   -h, --help            show this help message and exit
   -a "alpha"            Set terminal background transparency. *Only works in
                         URxvt*
+  -b background         Custom background color to use.
   -c                    Delete all cached colorschemes.
   -i "/path/to/img.jpg"
                         Which image or directory to use.
@@ -30,12 +31,14 @@ optional arguments:
                         Which colorscheme file to use.
   -n                    Skip setting the wallpaper.
   -o "script_name"      External script to run after "wal".
-  -q                    Quiet mode, don't print anything and don't display
+  -q                    Quiet mode, don"t print anything and don't display
                         notifications.
   -r                    Reload current colorscheme.
+  -R                    Restore previous theme.
   -t                    Fix artifacts in VTE Terminals. (Termite,
                         xfce4-terminal)
   -v                    Print "wal" version.
+  -e                    Skip Reloading Environment gtk/xrdb/i3/polybar
 ```
 
 
