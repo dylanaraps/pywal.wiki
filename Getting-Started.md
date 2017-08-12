@@ -67,7 +67,8 @@ Without this you'll be themeless until you run `wal` again.
 
 ```sh
 # Add this to your .xinitrc or whatever file starts programs on startup.
-wal -i "$(< "${HOME}/.cache/wal/wal")"
+# -R restores the last colorscheme that was in use.
+wal -R
 ```
 
 ## Numbers, garbage and junk is appearing in my terminal
