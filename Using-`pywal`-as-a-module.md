@@ -435,8 +435,10 @@ def main():
     pywal.export.every(colors, CACHE_DIR)
 
     # Export individual template files.
-    pywal.export.color(colors, "xresources", os.path.join(CACHE_DIR, "xresources"))
-    pywal.export.color(colors, "shell", os.path.join(CACHE_DIR, "colors.bash"))
+    pywal.export.color(colors, "xresources", 
+                       os.path.join(CACHE_DIR, "xresources"))
+    pywal.export.color(colors, "shell", 
+                       os.path.join(CACHE_DIR, "colors.bash"))
 
     # Reload xrdb, i3 and polybar.
     pywal.reload.env("/etc/foo/custom.Xresources")
