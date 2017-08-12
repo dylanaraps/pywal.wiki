@@ -35,7 +35,7 @@
     - When a directory is passed `wal` will select a random image from the directory.
 - **`cache_dir`**: 
     - Optional: `True`
-    - Type: `Path`
+    - Type: `string`
     - Default: `~/.cache/wal`
     - Only set this if you'd like to use a different cache location.
 
@@ -54,7 +54,7 @@ This function validates image input and returns a string containing the full pat
     - A path to an image or a directory.
 - **`cache_dir`**: 
     - Optional: `True`
-    - Type: `Path`
+    - Type: `string`
     - Default: `~/.cache/wal`
     - Only set this if you'd like to use a different cache location.
 - **`color_count`**:
@@ -107,7 +107,7 @@ See: **[Color `dict` format.](#color-dict-format)**
         - xfce4-terminal, termite, gnome-terminal etc.
 - **`cache_dir`**: 
     - Optional: `True`
-    - Type: `Path`
+    - Type: `string`
     - Default: `~/.cache/wal`
     - Only set this if you'd like to use a different cache location.
 
@@ -129,7 +129,7 @@ This function uses a `dict` of colors to apply the colorscheme to every open ter
     - Example: The output of `wal.create_palette()`
 - **`cache_dir`**: 
     - Optional: `True`
-    - Type: `Path`
+    - Type: `string`
     - Default: `~/.cache/wal`
     - Only set this if you'd like to use a different cache location.
 
@@ -199,7 +199,7 @@ This function takes an image as input and sets the wallpaper.
 
 - **`cache_dir`**: 
     - Optional: `True`
-    - Type: `Path`
+    - Type: `string`
     - Default: `~/.cache/wal`
     - Only set this if you'd like to use a different cache location.
 
@@ -219,7 +219,7 @@ This function returns a string with the full path to the current wallpaper.
         - xfce4-terminal, termite, gnome-terminal etc.
 - **`cache_dir`**: 
     - Optional: `True`
-    - Type: `Path`
+    - Type: `string`
     - Default: `~/.cache/wal`
     - Only set this if you'd like to use a different cache location.
 
@@ -401,11 +401,11 @@ main()
 ```py
 """Test script for wal api.
    This script uses a custom cache location for the files."""
-import pathlib
+import os
 import pywal
 
 
-CACHE_DIR = pathlib.Path.home() / "wal-test"
+CACHE_DIR = os.path.join(os.environ["HOME"], "wal-test-dir")
 COLOR_COUNT = 16
 
 
@@ -435,8 +435,8 @@ def main():
     pywal.export.every(colors, CACHE_DIR)
 
     # Export individual template files.
-    pywal.export.color(colors, "xresources", CACHE_DIR / xresources)
-    pywal.export.color(colors, "shell", CACHE_DIR / colors.bash)
+    pywal.export.color(colors, "xresources", os.path.join(CACHE_DIR, xresources))
+    pywal.export.color(colors, "shell", os.path.join(CACHE_DIR, colors.bash))
 
     # Reload xrdb, i3 and polybar.
     pywal.reload.env("/etc/foo/custom.Xresources")
