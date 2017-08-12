@@ -34,7 +34,7 @@ optional arguments:
   -q                    Quiet mode, don"t print anything and don't display
                         notifications.
   -r                    Reload current colorscheme.
-  -R                    Restore previous theme.
+  -R                    Restore previous colorscheme.
   -t                    Fix artifacts in VTE Terminals. (Termite,
                         xfce4-terminal)
   -v                    Print "wal" version.
