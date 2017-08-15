@@ -49,8 +49,20 @@ If your terminal's background color is now red, your terminal should work with `
 
 ### Pip install
 
+**Full install (*`sudo`*)**
+
+```sh
+pip3 install pywal
+```
+
+**User install (*No `sudo`*)**
+
 ```sh
 pip3 install --user pywal
+
+# Add local 'pip' to PATH:
+# (In your .bashrc, .zshrc etc)
+PATH="${PATH}:${HOME}/.local/bin/"
 ```
 
 
