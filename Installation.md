@@ -49,7 +49,7 @@ If your terminal's background color is now red, your terminal should work with `
 
 ### Pip install
 
-**Full install (*`sudo`*)**
+**System-wide install (*`sudo`*)**
 
 ```sh
 pip3 install pywal
