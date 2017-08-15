@@ -72,6 +72,10 @@ PATH="${PATH}:${HOME}/.local/bin/"
 git clone https://github.com/dylanaraps/pywal
 cd pywal
 pip3 install --user .
+
+# Add local 'pip' to PATH:
+# (In your .bashrc, .zshrc etc)
+PATH="${PATH}:${HOME}/.local/bin/"
 ```
 
 
