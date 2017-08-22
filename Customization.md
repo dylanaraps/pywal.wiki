@@ -7,6 +7,8 @@ Another customization example is a custom script I've created called `wal-set` \
 
 ## Table of Contents
 
+- **[Applications](#applications)**
+    - [Steam](#steam)
 - **[System Themes](#system-themes)**
     - [GTK2](#gtk2)
 - **[Window Managers](#window-managers)**
@@ -32,6 +34,15 @@ Another customization example is a custom script I've created called `wal-set` \
     - [Shell Variables](#shell-variables)
     - [JSON file](#json-file)
     - [YAML file](#yaml-file)
+
+
+## Applications
+
+### Steam
+
+You can use `wal_steam` to theme Steam using the colors from `wal`.
+
+https://github.com/kotajacob/wal_steam
 
 
 ## System Themes
