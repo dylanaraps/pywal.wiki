@@ -14,7 +14,7 @@
 
 ### Dependencies
 
-- `linux` or `macOS (iTerm2)`
+- `linux` or `macOS (iTerm2)` or `windows (no terminal support)`
 - `python 3.5+`
 - `imagemagick`
     - Colorscheme generation.
