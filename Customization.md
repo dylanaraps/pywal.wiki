@@ -14,6 +14,7 @@ Another customization example is a custom script I've created called `wal-set` \
 - **[Window Managers](#window-managers)**
     - [i3](#i3)
     - [bspwm](#bspwm)
+    - [sway](#sway)
 - **[Application Launchers](#application-launchers)**
     - [rofi](#rofi)
     - [dmenu](#dmenu)
@@ -115,6 +116,24 @@ bspc config active_border_color "$color2"
 bspc config focused_border_color "$color15"
 bspc config presel_border_color "$color1"
 ```
+
+
+### sway
+
+sway can `include` arbitrary configuration files. In your `.config/sway/config` file, add before any color usage:
+
+```
+include "$HOME/.cache/wal/colors-sway"
+```
+
+And `wal` will set your wallpaper (`$wallpaper`) and colors (`$background`, `$foreground` and `$color0` through `$color15`). To use them:
+
+```
+output <name> background $wallpaper <mode>
+client.focused $color0 $background $foreground $color7
+```
+
+See `man 5 sway` on how to set wallpapers and colors.
 
 
 ## Application Launchers
