@@ -21,7 +21,7 @@ Another customization example is a custom script I've created called `wal-set` \
 - **[Text Editors](#text-editors)**
     - [vim](#vim)
     - [emacs](#emacs)
-    - [IntelliJ](#IntelliJ)
+    - [IntelliJ](#intellij)
 - **[Taskbars](#taskbars)**
     - [polybar](#polybar)
     - [lemonbar](#lemonbar)
