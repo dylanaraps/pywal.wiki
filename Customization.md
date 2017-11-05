@@ -21,7 +21,7 @@ Another customization example is a custom script I've created called `wal-set` \
 - **[Text Editors](#text-editors)**
     - [vim](#vim)
     - [emacs](#emacs)
-    - [IntelliJ](#intellij)
+    - [JetBrains IDEs](#intellij)
 - **[Taskbars](#taskbars)**
     - [polybar](#polybar)
     - [lemonbar](#lemonbar)
@@ -193,7 +193,7 @@ Install [this package](https://github.com/cqql/xresources-theme), which will mak
 
 Note: There's an ongoing discussion in [#43](https://github.com/dylanaraps/pywal/pull/43) about making Emacs change colors on the fly.
 
-### IntelliJ
+### JetBrains IDEs
 
 Follow the instructions on this [repository](https://github.com/Mr-SD/intellijPywal) to integrate pywal with intellij idea or any other jetbrains IDE.
 
