@@ -15,7 +15,7 @@ Run `wal` and point it to either a directory (`wal -i "path/to/dir"`) or an imag
 ```sh
 usage: wal [-h] [-a "alpha"] [-b background] [-c] [-i "/path/to/img.jpg"]
            [-f "/path/to/colorscheme/file"] [-n] [-o "script_name"] [-q] [-r]
-           [-R] [-t] [-v] [-e]
+           [-R] [-s] [-t] [-v] [-e]
 
 wal - Generate colorschemes on the fly
 
@@ -33,12 +33,13 @@ optional arguments:
   -o "script_name"      External script to run after "wal".
   -q                    Quiet mode, don"t print anything and don't display
                         notifications.
-  -r                    Reload current colorscheme.
+  -r                    Deprecated: Use (cat ~/.cache/wal/sequences &)
+                        instead.
   -R                    Restore previous colorscheme.
-  -t                    Fix artifacts in VTE Terminals. (Termite,
-                        xfce4-terminal)
+  -s                    Skip changing colors in terminals.
+  -t                    Deprecated: Does nothing and is no longer needed.
   -v                    Print "wal" version.
-  -e                    Skip Reloading Environment gtk/xrdb/i3/polybar
+  -e                    Skip reloading gtk/xrdb/i3/sway/polybar
 ```
 
 
@@ -49,14 +50,13 @@ optional arguments:
 Add this line to your shell startup file. (`.bashrc`, `.zshrc`, `.mkshrc` etc.)
 
 ```sh
-# Import colorscheme from 'wal'
+# Import colorscheme from 'wal' asynchronously
 # &   # Run the process in the background.
 # ( ) # Hide shell job control messages.
-(wal -r &)
+(cat ~/.cache/wal/sequences &)
 
-# If the command above doesn't work,
-# try this alternative.
-setsid wal -r
+# Alternative (blocks terminal for 1-3ms)
+cat ~/.cache/wal/sequences
 ```
 
 ## Making the colorscheme persist on reboot
@@ -70,14 +70,6 @@ Without this you'll be themeless until you run `wal` again.
 # -R restores the last colorscheme that was in use.
 wal -R
 ```
-
-## Numbers, garbage and junk is appearing in my terminal
-
-This issue occurs in all VTE based terminals (`xfce4-terminal`, `gnome-terminal`, `termite` etc) and is caused by these terminals not supporting one of the color changing sequences. You can easily fix the issue by adding `-t` to all of your `wal` commands.
-
-The `-t` command disables the problem sequence and therefore stops the junk from being printed.
-
-**Note:** This issue is caused by this 10 year old VTE bug: https://bugzilla.gnome.org/show_bug.cgi?id=403130
 
 
 ## Using a custom wallpaper setter
