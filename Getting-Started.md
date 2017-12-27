@@ -3,7 +3,6 @@
 - [How to use `wal`](#how-to-use-wal)
 - [Applying the theme to new terminals](#applying-the-theme-to-new-terminals)
 - [Making the colorscheme persist on reboot](#making-the-colorscheme-persist-on-reboot)
-- [Numbers, garbage and junk is appearing in my terminal](#numbers-garbage-and-junk-is-appearing-in-my-terminal)
 - [Using a custom wallpaper setter](#using-a-custom-wallpaper-setter)
 - [Further Reading: --> Customization](https://github.com/dylanaraps/pywal/wiki/Customization)
 
