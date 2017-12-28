@@ -37,6 +37,8 @@ Another customization example is a custom script I've created called `wal-set` \
     - [Shell Variables](#shell-variables)
     - [JSON file](#json-file)
     - [YAML file](#yaml-file)
+- **[Other Tools](#other-tools)**
+    - [tabbed[(#tabbed)
 
 
 ## Applications
@@ -438,3 +440,13 @@ colors:
     color14: "#F1C9CB"
     color15: "#D2E2D0"
 ```
+
+## Other Tools
+
+### tabbed
+
+1. Remove all defined colors in our `config.h`
+2. In their place, include wal's exported colors via:
+
+#include "/home/<USER>/.cache/wal/colors-wal-dwm.h"
+(Replace <USER> with your username.)
