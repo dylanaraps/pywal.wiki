@@ -139,19 +139,23 @@ See `man 5 sway` on how to set wallpapers and colors.
 
 ### dwm
 
-Simply delete all defined colors in your config.h, and delete the `static const char colors[]` array.
+1. Delete all defined colors in your config.h
+2. Delete the `static const char colors[]` array.
+3. In its place, include wal's exported colors via: 
 
-In its place, include wal's exported colors via: 
+    ```
+    #include "/home/<USER>/.cache/wal/colors-wal-dwm.h"
+    ```
 
-```
-#include "/home/<USER>/.cache/wal/colors-wal-dwm.h"
-```
+(Replace \<USER\> with your username.)
 
-NOTE: this #include must be in the same location as the previously mentioned colors.
-Replace <USER> with your username.
+**NOTE**: this `#include` must be on the same line as what was previously deleted.
 
-This also assumes you have the "Urgent" color patch for dwm. If you do not, you will
-need to delete the last line of pywal's exported config. You can find the official patch [here](https://dwm.suckless.org/patches/urgentborder/dwm-6.1-urg-border.diff)
+This also assumes you have the "Urgent" color patch for dwm.
+
+You can find the official patch [here](https://dwm.suckless.org/patches/urgentborder/dwm-6.1-urg-border.diff)
+
+If you have not or do not wish to patch dwm, you will need to delete the last line of pywal's exported config.
 
 ## Application Launchers
 
