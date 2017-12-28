@@ -28,6 +28,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [lemonbar](#lemonbar)
 - **[Terminal Emulators](#terminal-emulators)**
     - [konsole](#konsole)
+    - [st](#st)
     - [PuTTY](#putty)
     - [Terminal.sexy](#terminalsexy)
 - **[Web Files](#web-files)**
@@ -255,6 +256,18 @@ lemonbar -B "$color0" -F "$color8" # Other flags here.
 ### Konsole
 
 `wal` generates a Konsole colorscheme that can be imported into Konsole. The file is called `colors-konsole.colorscheme` and is located in the cache folder.
+
+### st
+
+1. Remove all color definitions in your `config.h`
+2. Remove the `const char *colorname[]` array
+3. Include wal's export colors via:
+
+```
+#include "/home/<USER>/.cache/wal/colors-wal-st.h"
+```
+
+(replace <\USER\> with your user name)
 
 
 ### PuTTY
