@@ -38,8 +38,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [JSON file](#json-file)
     - [YAML file](#yaml-file)
 - **[Other Tools](#other-tools)**
-    - [tabbed[(#tabbed)
-
+    - [tabbed](#tabbed)
 
 ## Applications
 
@@ -142,7 +141,7 @@ See `man 5 sway` on how to set wallpapers and colors.
 ### dwm
 
 1. Delete all defined colors in your config.h
-2. Delete the `static const char colors[]` array.
+2. Delete the `static const char *colors[]` array.
 3. In its place, include wal's exported colors via: 
 
     ```
@@ -445,8 +444,11 @@ colors:
 
 ### tabbed
 
-1. Remove all defined colors in our `config.h`
+1. Remove all defined colors in your `config.h`
 2. In their place, include wal's exported colors via:
 
-#include "/home/<USER>/.cache/wal/colors-wal-dwm.h"
-(Replace <USER> with your username.)
+```
+#include "/home/<USER>/.cache/wal/colors-wal-tabbed.h"
+```
+
+(Replace \<USER\> with your username.)
