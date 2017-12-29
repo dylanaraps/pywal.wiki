@@ -210,7 +210,7 @@ This function returns a string with the full path to the current wallpaper.
 
 ### `pywal.reload.colors(vte, cache_dir)`
 
-#### Removed in `1.0.0`+
+#### Deprecated in `1.0.0`+ will be removed in the future.
 
 **Parameters:**
 
