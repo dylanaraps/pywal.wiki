@@ -27,11 +27,11 @@ rofi.color-window: {color15}, {color15}, {color15}
 
 **Variables**
 
-- `{color0}` --> `{color15}`
-- `{background}`
-- `{foreground}`
-- `{cursor}`
-- `wallpaper`
+- `{color0}` --> `{color15}`: Colors 0-15.
+- `{background}`: Background color.
+- `{foreground}`: Foreground color.
+- `{cursor}`: Cursor color.
+- `{wallpaper}`: The full path to the current wallpaper.
 
 **Modifiers**
 
