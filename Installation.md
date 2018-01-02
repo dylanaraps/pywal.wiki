@@ -14,13 +14,13 @@
 
 ### Dependencies
 
-- `linux` or `macOS (iTerm2)` or `windows (no terminal support)`
+- `linux` or `bsd` or `macOS (iTerm2)` or `windows (no terminal support)`
 - `python 3.5+`
 - `imagemagick`
     - Colorscheme generation.
 - `xfce`, `gnome`, `cinnamon`, `mate`
     - Desktop wallpaper setting.
-- `feh`, `nitrogen`, `bgs`, `hsetroot`, `habak`
+- `feh`, `nitrogen`, `bgs`, `hsetroot`, `habak`, `display`
     - Universal wallpaper setting.
 
 
