@@ -53,22 +53,17 @@ https://github.com/kotajacob/wal_steam
 ## System Themes
 
 
-### GTK2
+### GTK2/GTK3
 
-To use `wal` with `GTK2` applications you'll need to do the following:
+To use `wal` with `GTK2/3` applications you'll need to do the following:
 
-1. Download my fork of Flatabulous.
-    - https://github.com/dylanaraps/Flatabulous-wal ([direct download](https://github.com/dylanaraps/Flatabulous-wal/archive/master.zip))
-2. Copy the theme to `~/.themes`.
-3. Rename the theme to `Flatabulous-wal`.
-4. Set your system GTK theme to `Flatabulous-wal`.
-5. Run `wal` to create the initial theme color file.
-6. `wal` should now reload your GTK theme everytime you run it.
+1. Install `oomox`.
+    - https://github.com/actionless/oomox
+2. Run `wal`.
+3. Select `wal` as your GTK theme.
 
 **Caveats:**
 
-- The theme uses `gtk-engine-murrine`.
-    - Make sure it's installed to use all theme features.
 - `Python 2` must be installed to reload the GTK theme on the fly.
     - The reload script requires `send_clientmessage_toall()` which isn't available in the `Python 3` GTK/Gdk libraries.
 
