@@ -10,7 +10,7 @@ Another customization example is a custom script I've created called `wal-set` \
 - **[Applications](#applications)**
     - [Steam](#steam)
 - **[System Themes](#system-themes)**
-    - [GTK2](#gtk2)
+    - [GTK2/GTK3](##gtk2gtk3)
 - **[Window Managers](#window-managers)**
     - [i3](#i3)
     - [bspwm](#bspwm)
