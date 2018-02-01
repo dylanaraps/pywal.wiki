@@ -6,16 +6,21 @@ The default `rofi` configuration in `pywal` is a black background with white tex
 
 1. Find the default template file. 
    - https://github.com/dylanaraps/pywal/tree/master/pywal/templates
-   - For `rofi` it's called `colors-rofi.Xresources`.
-1. Create a file called `colors-rofi.Xresources` in `~/.config/wal/templates`.
-2. Define your own colors for `rofi` using the values you want.
+   - For `rofi` it's called `colors-rofi.rasi`.
+1. Create a file called `colors-rofi.rasi` in `~/.config/wal/templates`.
+2. Define your own colors for `rofi` using the values you want based on the original template.
 
-```xrdb
-! State:           bg,        fg,        bg2,        hlbg,       hlfg
-rofi.color-normal: {color15}, {color0},  {color15},  {color0},   {color15}
-rofi.color-active: {color15}, {color0},  {color15},  {color0},   {color15}
-rofi.color-urgent: {color15}, {color0},  {color15},  {color0},   {color0}
-rofi.color-window: {color15}, {color15}, {color15}
+```rasi
+// Example snippet.
+* {{
+    active-background: {color2};
+    active-foreground: {foreground};
+    normal-background: {background};
+    normal-foreground: {foreground};
+    urgent-background: {color1};
+    urgent-foreground: {foreground};
+    // ...
+}}
 ```
 
 3. Rerun `wal` to apply the new settings.
