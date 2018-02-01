@@ -158,10 +158,14 @@ If you have not or do not wish to patch dwm, you will need to delete the last li
 
 ### rofi
 
-Add the following line to your `rofi` config file located in `~/.config/rofi/config`. If the file doesn't exist, you can just create it.
+Add one of the following lines to your `rofi` config file located in `~/.config/rofi/config`. If the file doesn't exist, you can just create it.
 
 ```
-rofi.theme: ~/.cache/wal/colors-rofi.rasi
+# Dark theme.
+rofi.theme: ~/.cache/wal/colors-rofi-dark.rasi
+
+# Light theme.
+rofi.theme: ~/.cache/wal/colors-rofi-light.rasi
 ```
 
 **Defining your own custom theme.**
