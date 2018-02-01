@@ -158,8 +158,15 @@ If you have not or do not wish to patch dwm, you will need to delete the last li
 
 ### rofi
 
-`wal` updates rofi's colors for you out of the box, automatically.
+Add the following line to your `rofi` config file located in `~/.config/rofi/config`. If the file doesn't exist, you can just create it.
 
+```
+rofi.theme: ~/.cache/wal/colors-rofi.rasi
+```
+
+**Defining your own custom theme.**
+
+See: https://github.com/dylanaraps/pywal/wiki/User-Template-Files
 
 ### dmenu
 
