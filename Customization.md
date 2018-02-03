@@ -235,9 +235,21 @@ Polybar can read colors from `Xresources` to set the bar's colors. `wal` will al
 
 Example:
 
-```vim
-fg = ${xrdb:color7}
-bg = ${xrdb:color2}
+```ini
+[colors]
+background = ${xrdb:color0:#222}
+foreground = ${xrdb:color7:#222}
+foreground-alt = ${xrdb:color7:#222}
+primary = ${xrdb:color1:#222}
+secondary = ${xrdb:color2:#222}
+alert = ${xrdb:color3:#222}
+
+[bar/bar]
+; ...
+background = ${colors.background}
+foreground = ${colors.foreground}
+
+; ...
 ```
 
 
