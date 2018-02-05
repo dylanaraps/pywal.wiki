@@ -204,6 +204,8 @@ dmenu_run -nb "$color0" -nf "$color15" -sb "$color1" -sf "$color15"
 
 I've created a vim colorscheme for use with with the colors `wal` generates and you can install it using any vim package manager. The colorscheme uses your terminal colors so it'll adapt to the colorscheme changes automatically.
 
+Neovim users, make sure to remove `set termguicolors` as it messes up the colorscheme.
+
 You can find the colorscheme here: https://github.com/dylanaraps/wal.vim
 
 Example:
