@@ -2,3 +2,4 @@ Below are plugins that have been written by either myself or another `wal` user.
 
 * [Hyper Terminal](https://github.com/dneustadt/hyper-wal)
 * [Vim](https://github.com/dylanaraps/wal.vim)
+* [vtop](https://github.com/elock37/wal_vtop)
