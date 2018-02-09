@@ -62,7 +62,7 @@ pip3 install --user pywal
 
 # Add local 'pip' to PATH:
 # (In your .bashrc, .zshrc etc)
-PATH="${PATH}:${HOME}/.local/bin/"
+export PATH="${PATH}:${HOME}/.local/bin/"
 ```
 
 
@@ -75,7 +75,7 @@ pip3 install --user .
 
 # Add local 'pip' to PATH:
 # (In your .bashrc, .zshrc etc)
-PATH="${PATH}:${HOME}/.local/bin/"
+export PATH="${PATH}:${HOME}/.local/bin/"
 ```
 
 
