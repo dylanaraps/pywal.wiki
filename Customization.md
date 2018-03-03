@@ -154,8 +154,9 @@ You can find the official patch [here](https://dwm.suckless.org/patches/urgentbo
 
 If you have not or do not wish to patch dwm, you will need to delete the last line of pywal's exported config.
 
-Q: "I do not have a *colors[] array in my config.h?"
-A: The dwm-6.1 package in some distros, (namely gentoo), is out of date 
+**Q**: "I do not have a *colors[] array in my config.h?"
+
+**A**: The dwm-6.1 package in some distros, (namely gentoo), is out of date 
 and does not include the *colors[] array. Please use the current git version of dwm,
 which can be found at http://git.suckless.org/dwm
 
