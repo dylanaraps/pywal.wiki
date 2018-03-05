@@ -156,9 +156,7 @@ If you have not or do not wish to patch dwm, you will need to delete the last li
 
 **Q**: "I do not have a *colors[] array in my config.h?"
 
-**A**: The dwm-6.1 package in some distros, (namely gentoo), is out of date 
-and does not include the *colors[] array. Please use the current git version of dwm,
-which can be found at http://git.suckless.org/dwm
+**A**: 6.1 and older dwm releases do not include the *colors[] array and the colors are named differently than in the `wal` output. Please use the current git version of dwm, which can be found at http://git.suckless.org/dwm
 
 ## Application Launchers
 
