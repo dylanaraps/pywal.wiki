@@ -163,18 +163,22 @@ If you have not or do not wish to patch dwm, you will need to delete the last li
 
 To use `wal` with chunkwm you need to modify chunkwm's configuration file (`~/.chunkwmrc`) in order to include colors from an different file, so that it includes this lines: 
 
-```source .cache/wal/chunkwmcolors
+```
+source .cache/wal/chunkwmcolors
 
 NFOCUS=$(echo $FOCUS | sed 's/#//')
 NPRESE=$(echo $PRESE | sed 's/#//')
 
 chunkc set preselect_border_color        $NPRESE
-chunkc set focused_border_color          $NFOCUS```
+chunkc set focused_border_color          $NFOCUS
+```
 
 Furthermore, you need to define a new pywal template here: `.config/wal/templates/chunkwmcolors` that reads so:
 
-```FOCUS=0xff{color2}
-PRESE=0xff{color1}```
+```
+FOCUS=0xff{color2}
+PRESE=0xff{color1}
+```
 
 substituing {color1} and {color2} for whichever colros in your coloscheme you'd like to use for, respectively, the preselected window border and the focused window border.
 
