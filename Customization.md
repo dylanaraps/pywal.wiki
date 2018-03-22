@@ -16,6 +16,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [bspwm](#bspwm)
     - [sway](#sway)
     - [dwm](#dwm)
+    - [chunkwm](#chunkwm)
 - **[Application Launchers](#application-launchers)**
     - [rofi](#rofi)
     - [dmenu](#dmenu)
@@ -157,6 +158,25 @@ If you have not or do not wish to patch dwm, you will need to delete the last li
 **Q**: "I do not have a *colors[] array in my config.h?"
 
 **A**: 6.1 and older dwm releases do not include the *colors[] array and the colors are named differently than in the `wal` output. Please use the current git version of dwm, which can be found at http://git.suckless.org/dwm
+
+### chunkwm
+
+To use `wal` with chunkwm you need to modify chunkwm's configuration file (`~/.chunkwmrc`) in order to include colors from an different file, so that it includes this lines: 
+
+```source .cache/wal/chunkwmcolors
+
+NFOCUS=$(echo $FOCUS | sed 's/#//')
+NPRESE=$(echo $PRESE | sed 's/#//')
+
+chunkc set preselect_border_color        $NPRESE
+chunkc set focused_border_color          $NFOCUS```
+
+Furthermore, you need to define a new pywal template here: `.config/wal/templates/chunkwmcolors` that reads so:
+
+```FOCUS=0xff{color2}
+PRESE=0xff{color1}```
+
+substituing {color1} and {color2} for whichever colros in your coloscheme you'd like to use for, respectively, the preselected window border and the focused window border.
 
 ## Application Launchers
 
