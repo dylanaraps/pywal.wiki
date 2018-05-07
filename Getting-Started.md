@@ -30,7 +30,7 @@ optional arguments:
                         Which colorscheme file to use.
   -n                    Skip setting the wallpaper.
   -o "script_name"      External script to run after "wal".
-  -q                    Quiet mode, don"t print anything and don't display
+  -q                    Quiet mode, don't print anything and don't display
                         notifications.
   -r                    Deprecated: Use (cat ~/.cache/wal/sequences &)
                         instead.
