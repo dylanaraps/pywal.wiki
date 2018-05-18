@@ -315,7 +315,7 @@ lemonbar -B "$color0" -F "$color8" # Other flags here.
 #include "/home/<USER>/.cache/wal/colors-wal-st.h"
 ```
 
-(replace USER\> with your user name)
+(replace \<USER\> with your user name)
 
 **NOTE**: this `#include` must be on the same line as what was previously deleted.
 
