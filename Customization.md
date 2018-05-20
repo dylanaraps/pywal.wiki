@@ -318,6 +318,7 @@ lemonbar -B "$color0" -F "$color8" # Other flags here.
 (replace \<USER\> with your user name)
 
 **NOTE**: this `#include` must be on the same line as what was previously deleted.
+**NOTE**: there is a patch to st which loads a colorscheme from Xresources: https://st.suckless.org/patches/xresources/
 
 ### PuTTY
 
