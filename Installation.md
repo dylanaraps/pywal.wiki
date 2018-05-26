@@ -84,4 +84,4 @@ export PATH="${PATH}:${HOME}/.local/bin/"
 
 #### Arch Linux
 
-`pywal` is available in the Arch Linux repos as `python-pywal` or in the AUR as `python-pywal-git`.
+`pywal` is available in the Arch Linux repos as `python-pywal`.
