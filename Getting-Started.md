@@ -36,7 +36,7 @@ optional arguments:
                         instead.
   -R                    Restore previous colorscheme.
   -s                    Skip changing colors in terminals.
-  -t                    Deprecated: Does nothing and is no longer needed.
+  -t                    Skip changing colors in ttys.
   -v                    Print "wal" version.
   -e                    Skip reloading gtk/xrdb/i3/sway/polybar
 ```
