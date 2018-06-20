@@ -67,7 +67,7 @@ To use `wal` with `GTK2/3` applications you'll need to do the following:
 
 - `Python 2` must be installed to reload the GTK theme on the fly.
     - The reload script requires `send_clientmessage_toall()` which isn't available in the `Python 3` GTK/Gdk libraries.
-
+- On the fly reload only works in GTK2 programs.
 
 ## Window Managers
 
