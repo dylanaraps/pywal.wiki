@@ -114,7 +114,10 @@ The `bpswmrc` file is a shell script which makes using `wal`'s colors easy!
 bspc config normal_border_color "$color1"
 bspc config active_border_color "$color2"
 bspc config focused_border_color "$color15"
-bspc config presel_border_color "$color1"
+# Use the line below if you are on bspwm >= 0.9.4
+bspc config presel_feedback_color "$color1"
+# Use the line below if you are on bspwm < 0.9.4
+#bspc config presel_border_color "$color1"
 ```
 
 
