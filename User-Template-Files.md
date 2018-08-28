@@ -2,12 +2,12 @@ As of version `1.0.0` `pywal` now supports user defined template files. What thi
 
 The user defined files are read from `~/.config/wal/templates/` and are exported to `~/.cache/wal/` under the same name. Using this feature you can also overwrite the default export files, here's an example using `rofi`.
 
-The default `rofi` configuration in `pywal` is a black background with white text. Say you want to invert these colors and have a white background with black text, here are the steps to do so.
+The default `rofi` configuration in `pywal` has both a light and dark variation. You can modify either one of these themes by adding your own under the aforementioned directory. To demonstrate, the steps to customize the dark version of the theme are:
 
 1. Find the default template file. 
    - https://github.com/dylanaraps/pywal/tree/master/pywal/templates
-   - For `rofi` it's called `colors-rofi.rasi`.
-1. Create a file called `colors-rofi.rasi` in `~/.config/wal/templates`.
+   - For `rofi` it's called `colors-rofi-dark.rasi` (`colors-rofi-light.rasi` for the light version).
+1. Create a file called `colors-rofi-dark.rasi` in `~/.config/wal/templates`.
 2. Define your own colors for `rofi` using the values you want based on the original template.
 
 ```rasi
