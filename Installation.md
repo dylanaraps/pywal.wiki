@@ -85,3 +85,11 @@ export PATH="${PATH}:${HOME}/.local/bin/"
 #### Arch Linux
 
 `pywal` is available in the Arch Linux repos as `python-pywal`.
+
+## Backends
+
+If you want to enable alternative backends, install the supported backend via pip. To install `colorz` for example:
+
+```
+pip3 install --user colorz
+```
