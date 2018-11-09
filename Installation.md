@@ -8,6 +8,7 @@
     - [Manual/Git install](#manualgit-install)
     - [OS/Distro Packages](#osdistro-packages)
         - [Arch Linux](#arch-linux)
+- **[Backends](#backends)**
 
 
 ## Requirements
