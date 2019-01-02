@@ -164,10 +164,12 @@ If you have not or do not wish to patch dwm, you will need to delete the last li
 
 ### chunkwm
 
-To use `wal` with chunkwm you need to modify chunkwm's configuration file (`~/.chunkwmrc`) in order to include colors from an different file, so that it includes this lines: 
+Before you start check where your pywal cache is located at. Run `wal` at least once and create a colorscheme. Usually you will find the generated scheme either in `~/.cache/wal/colors.yml` or `.cache/wal/colors.yml`. This depends on which OS you are on and how you installed pywal.
+
+To use `wal` with chunkwm you need to modify chunkwm's configuration file (`~/.chunkwmrc`) in order to include colors from an different file, so that it includes these lines: 
 
 ```
-source .cache/wal/chunkwmcolors
+source ~/.cache/wal/chunkwmcolors # replace the cache part of the path with your actual cache path as determined before
 
 NFOCUS=$(echo $FOCUS | sed 's/#//')
 NPRESE=$(echo $PRESE | sed 's/#//')
@@ -176,14 +178,16 @@ chunkc set preselect_border_color        $NPRESE
 chunkc set focused_border_color          $NFOCUS
 ```
 
-Furthermore, you need to define a new pywal template here: `.config/wal/templates/chunkwmcolors` that reads so:
+Now you need to define a new pywal template at `~/.config/wal/templates/chunkwmcolors` or `.config/wal/templates` (again, depending on your installation) that reads so:
 
 ```
 FOCUS=0xff{color2}
 PRESE=0xff{color1}
 ```
 
-substituing {color1} and {color2} for whichever colros in your coloscheme you'd like to use for, respectively, the preselected window border and the focused window border.
+substituting {color1} and {color2} for whichever colors in your colorscheme you'd like to use for, respectively, the preselected window border and the focused window border. Do not put the actual color hexes here, just their names as per the `colors.yml` file in wal's cache folder.
+
+Check 
 
 ## Application Launchers
 
