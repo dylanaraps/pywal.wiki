@@ -29,6 +29,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [lemonbar](#lemonbar)
 - **[Terminal Emulators](#terminal-emulators)**
     - [konsole](#konsole)
+    - [kitty](#kitty)
     - [st](#st)
     - [PuTTY](#putty)
     - [Terminal.sexy](#terminalsexy)
@@ -315,6 +316,16 @@ lemonbar -B "$color0" -F "$color8" # Other flags here.
 `ln ~/.cache/wal/colors-konsole.colorscheme ~/.local/share/konsole `
 
 Although the symlink does not need to be updated after running pywal, a restart (or theme switch) of Konsole is needed to pick up the new color scheme.
+
+### kitty
+
+Open you kitty config file, usually `~/.config/kitty/kitty.conf`. Alternatively you can press Ctrl+Shift+F2 from within kitty to open the config in an editor. The colour config for kitty is exported by wal as `~/.cache/wal/colors-kitty.conf` and can be used by placing the following inside your kitty config file.
+
+```
+include ~/.cache/wal/colors-kitty.conf
+```
+
+If you have any existing colour definitions in your config file, make sure to paste the line after all of them or comment them out to avoid overriding the values in `colors-kitty.conf`
 
 ### st
 
