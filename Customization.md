@@ -179,7 +179,7 @@ chunkc set preselect_border_color        $NPRESE
 chunkc set focused_border_color          $NFOCUS
 ```
 
-Now you need to define a new pywal template at `~/.config/wal/templates/` or `.config/wal/templates\` (again, depending on your installation) that is called `chunkwmcolors` with the following content:
+Now you need to define a new pywal template at `~/.config/wal/templates/` or `.config/wal/templates/` (again, depending on your installation) that is called `chunkwmcolors` with the following content:
 
 ```
 FOCUS=0xff{color2}
@@ -203,6 +203,7 @@ function pywal {
     wal -i $current_wallpaper -n
 }
 ```
+
 Put this into your `.zshrc` or whatever shell you happen to use and by running this command you will get a shiny chunkwm compatible color scheme. Restart chunkwm and you are good to go.
 
 ## Application Launchers
