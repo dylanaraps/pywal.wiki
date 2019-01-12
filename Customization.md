@@ -179,7 +179,7 @@ chunkc set preselect_border_color        $NPRESE
 chunkc set focused_border_color          $NFOCUS
 ```
 
-Now you need to define a new pywal template at `~/.config/wal/templates/chunkwmcolors` or `.config/wal/templates` (again, depending on your installation) that reads so:
+Now you need to define a new pywal template at `~/.config/wal/templates/` or `.config/wal/templates\` (again, depending on your installation) that is called `chunkwmcolors` with the following content:
 
 ```
 FOCUS=0xff{color2}
@@ -188,7 +188,22 @@ PRESE=0xff{color1}
 
 substituting {color1} and {color2} for whichever colors in your colorscheme you'd like to use for, respectively, the preselected window border and the focused window border. Do not put the actual color hexes here, just their names as per the `colors.yml` file in wal's cache folder.
 
-Check 
+Run `wal` again after this to populate the config's `.chunkwmcolors` file from the template. Then restart `chunkwm`.
+
+A simple script function for writing the template and then generating the schemes from the current wallpaper might look like this:
+
+```
+function pywal {
+    # ensure that the template file is available
+    echo "FOCUS=0xff{color2}" > ~/.config/wal/templates/chunkwmcolors
+    echo "PRESE=0xff{color1}" >> ~/.config/wal/templates/chunkwmcolors
+
+    # generate color scheme from current wallpaper
+    current_wallpaper="$(osascript -e 'tell app "finder" to get posix path of (get desktop picture as alias)')"
+    wal -i $current_wallpaper -n
+}
+```
+Put this into your `.zshrc` or whatever shell you happen to use and by running this command you will get a shiny chunkwm compatible color scheme. Restart chunkwm and you are good to go.
 
 ## Application Launchers
 
