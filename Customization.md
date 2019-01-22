@@ -61,7 +61,7 @@ To use `wal` with `GTK2/3` applications you'll need to do the following:
 
 1. Install `oomox`.
     - https://github.com/actionless/oomox
-2. Run `wal` with `-g`.
+2. Run `wal` with `-<something else> there is no -g in options!!!`.
 3. Select `wal` as your GTK theme using your system's theme picker.
 
 **Caveats:**
