@@ -9,8 +9,6 @@ Another customization example is a custom script I've created called `wal-set` \
 
 - **[Applications](#applications)**
     - [Steam](#steam)
-- **[System Themes](#system-themes)**
-    - [GTK2/GTK3](#gtk2gtk3)
 - **[Window Managers](#window-managers)**
     - [i3](#i3)
     - [bspwm](#bspwm)
@@ -51,24 +49,6 @@ You can use `wal_steam` to theme Steam using the colors from `wal`.
 
 https://github.com/kotajacob/wal_steam
 
-
-## System Themes
-
-
-### GTK2/GTK3
-
-To use `wal` with `GTK2/3` applications you'll need to do the following:
-
-1. Install `oomox`.
-    - https://github.com/actionless/oomox
-2. Run `wal` with `-g`.
-3. Select `wal` as your GTK theme using your system's theme picker.
-
-**Caveats:**
-
-- `Python 2` must be installed to reload the GTK theme on the fly.
-    - The reload script requires `send_clientmessage_toall()` which isn't available in the `Python 3` GTK/Gdk libraries.
-- On the fly reload only works in GTK2 programs.
 
 ## Window Managers
 
