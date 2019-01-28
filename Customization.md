@@ -337,6 +337,8 @@ If you have any existing colour definitions in your config file, make sure to pa
 
 **NOTE**: this `#include` must be on the same line as what was previously deleted.
 **NOTE**: there is a patch to st which loads a colorscheme from Xresources: https://st.suckless.org/patches/xresources/
+**NOTE**: this `#include` would not work with [alpha](http://st.suckless.org/patches/alpha/) patch.
+If you want to make it work with alpha patch, you have to change `colors-wal-st.h` such that `defaultbg` is set to `257`, `defaultfg` is set to `256`. This creates light theme. For dark theme, the color represented by `256` and `257` must be swapped with each other.
 
 ### PuTTY
 
