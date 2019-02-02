@@ -19,6 +19,8 @@
 - `python 3.5+`
 - `imagemagick`
     - Colorscheme generation.
+- `pidof` (`procps`)
+    - Detection of running programs.
 - `xfce`, `gnome`, `cinnamon`, `mate`
     - Desktop wallpaper setting.
 - `feh`, `nitrogen`, `bgs`, `hsetroot`, `habak`, `display`
