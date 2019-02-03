@@ -44,5 +44,6 @@ Note: These apply to all variables minus `wallpaper`.
 
 - `{var}`: Output the color in `hex`.
 - `{var.rgb}`: Output the color in `rgb`.
+- `{var.rgba}`: Output the color in `rgba`.
 - `{var.xrgba}`: Output the color in `xrgb`.
 - `{var.strip}`: Output the color in `hex` (without a `#`).
