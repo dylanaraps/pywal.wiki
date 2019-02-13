@@ -362,7 +362,7 @@ Although the symlink does not need to be updated after running pywal, a restart 
 
 ### kitty
 
-Open you kitty config file, usually `~/.config/kitty/kitty.conf`. Alternatively you can press Ctrl+Shift+F2 from within kitty to open the config in an editor. The colour config for kitty is exported by wal as `~/.cache/wal/colors-kitty.conf` and can be used by placing the following inside your kitty config file.
+Open your kitty config file, usually `~/.config/kitty/kitty.conf`. Alternatively you can press Ctrl+Shift+F2 from within kitty to open the config in an editor. The colour config for kitty is exported by wal as `~/.cache/wal/colors-kitty.conf` and can be used by placing the following inside your kitty config file.
 
 ```
 include ~/.cache/wal/colors-kitty.conf
