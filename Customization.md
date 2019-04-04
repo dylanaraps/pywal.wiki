@@ -35,6 +35,7 @@ Another customization example is a custom script I've created called `wal-set` \
 - **[Web Files](#web-files)**
     - [CSS variables](#css-variables)
     - [SCSS variables](#scss-variables)
+    - [Firefox reader mode](#firefox-reader-mode)
 - **[Scripting Files](#scripting-files)**
     - [Shell Variables](#shell-variables)
     - [JSON file](#json-file)
@@ -449,6 +450,49 @@ a {
 }
 ```
 
+### Firefox reader mode
+
+Reader View is a Firefox feature that strips away clutter like buttons, ads and background images, and changes the page's text size, contrast and layout for better readability ([more information](https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages)).
+
+You can customize this mode with wal css file:
+
+1. type `about:support` in the address bar and copy the *Profile folder* path (should be something like `/home/username/.mozilla/firefox/885a2m8x.default`);
+2. go to this directory and create `chrome` folder if not created yet;
+3. in this folder, create/edit the file `userContent.css` by adding custom css attributes according to your preferences (see below);
+4. restart Firefox.
+
+Theses classes are added by Firefox on the `body` element:
+- `loaded` when reader mode is enabled;
+- `dark` when dark background is selected;
+- `light` when light background is selected;
+- `sepia` when sepia background is selected;
+- `serif` when serif font is selected;
+- `sans-serif` when sans-serif font is selected.
+
+Use the selectors you want (`.body.loaded.dark`, `.body.loaded.sans-serif`, ...) or combine them (`.body.loaded.dark.sans-serif`, ...) and don't forget to add `!important` after each line.
+
+userContent.css example:
+
+```css
+@import url('file:///home/your_user_name/.cache/wal/colors.css');
+
+body.loaded.dark {
+  color: var(--foreground) !important;
+  background-color: var(--background) !important;
+}
+
+body.loaded.dark h1 {
+  color: var(--color1) !important;
+}
+
+body.loaded.dark h2, body.loaded.dark h3, body.loaded.dark h4, body.loaded.dark h5, body.loaded.dark h6 {
+  color: var(--color4) !important;
+}
+
+body.loaded.dark strong {
+  color: var(--color5) !important;
+}
+```
 
 ## Scripting Files
 
