@@ -89,6 +89,10 @@ export PATH="${PATH}:${HOME}/.local/bin/"
 
 `pywal` is available in the Arch Linux repos as `python-pywal`.
 
+#### Nixpkgs/NixOS
+
+`pywal` is availalble in Nixpkgs as `pywal`
+
 ## Backends
 
 If you want to enable alternative backends, install the supported backend via pip. To install `colorz` for example:
