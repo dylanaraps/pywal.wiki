@@ -302,7 +302,7 @@ colorscheme wal
 You have 2 options:
 
 * Install [xresources-theme](https://github.com/cqql/xresources-theme) to make Emacs generate a theme using X environment's colors.
-* Install [ewal](https://gitlab.com/jjzmajic/ewal), a theme agnostic colorscheme generator that uses `pywal` palettes as its input (and adds more shades to them, but only if you want them). It currently completely integrates with [spacemacs-theme](https://github.com/nashamri/spacemacs-theme) (more coming soon), so you don't loose out on any detail when changing colorschemes. You can also use its utility functions to configure you current theme to your liking with `pywal` colors.
+* Install [ewal](https://gitlab.com/jjzmajic/ewal), a theme agnostic colorscheme generator that uses `pywal` palettes as its input (and adds more shades to them, but only if you want them). It currently completely integrates with [spacemacs-theme](https://github.com/nashamri/spacemacs-theme) (more coming soon), so you don't loose out on any detail when changing colorschemes. You can also use its utility functions to configure your current theme to your liking with `pywal` colors.
 
 Note: There's an ongoing discussion in [#43](https://github.com/dylanaraps/pywal/pull/43) about making Emacs change colors on the fly.
 
