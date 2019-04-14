@@ -93,6 +93,10 @@ export PATH="${PATH}:${HOME}/.local/bin/"
 
 `pywal` is availalble in Nixpkgs as `pywal`
 
+#### Source Mage GNU/Linux
+
+`pywal` is available in test grimoire as `pywal`
+
 ## Backends
 
 If you want to enable alternative backends, install the supported backend via pip. To install `colorz` for example:
