@@ -277,6 +277,12 @@ As a separate script (`dmen.sh`):
 dmenu_run -nb "$color0" -nf "$color15" -sb "$color1" -sf "$color15"
 ```
 
+Alternatively, you can modify dmenu's config.h file to apply the colors to all dmenu scripts:
+1. Delete the ```static const char *colors[]``` array
+2. In its place, include wal's exported colors via:
+```
+#include "/home/<USER>/.cache/wal/colors-wal-dmenu.h"
+```
 
 ## Text Editors
 
