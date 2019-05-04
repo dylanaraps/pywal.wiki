@@ -162,7 +162,7 @@ And `wal` will set your wallpaper (`$wallpaper`) and colors (`$background`, `$fo
 
 ```
 output <name> background $wallpaper <mode>
-client.focused $color0 $background $foreground $color7
+client.focused $color0 $background $foreground $color7 $background
 ```
 
 See `man 5 sway` on how to set wallpapers and colors.
