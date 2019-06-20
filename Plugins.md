@@ -5,3 +5,5 @@ Below are plugins that have been written by either myself or another `wal` user.
 * [Emacs](https://gitlab.com/jjzmajic/ewal)
 * [vtop](https://github.com/elock37/wal_vtop)
 * [Razer peripherals](https://github.com/LoLei/razer-cli)
+* [Zathura](https://github.com/GideonWolfe/Zathura-Pywal)
+* [Gnuplot](https://github.com/GideonWolfe/Gnuplot-Pywal)
