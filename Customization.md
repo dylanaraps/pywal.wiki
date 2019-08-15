@@ -242,10 +242,10 @@ Add one of the following lines to your `rofi` config file located in `~/.config/
 
 ```
 # Dark theme.
-rofi.theme: ~/.cache/wal/colors-rofi-dark.rasi
+theme: "~/.cache/wal/colors-rofi-dark.rasi";
 
 # Light theme.
-rofi.theme: ~/.cache/wal/colors-rofi-light.rasi
+theme: "~/.cache/wal/colors-rofi-dark.rasi";
 ```
 
 **Defining your own custom theme.**
