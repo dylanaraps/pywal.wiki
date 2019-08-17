@@ -15,7 +15,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [bspwm](#bspwm)
     - [sway](#sway)
     - [dwm](#dwm)
-    - [chunkwm](#chunkwm)
+    - [yabai](#yabai)
 - **[Application Launchers](#application-launchers)**
     - [rofi](#rofi)
     - [dmenu](#dmenu)
@@ -191,48 +191,45 @@ If you have not or do not wish to patch dwm, you will need to delete the last li
 
 **A**: 6.1 and older dwm releases do not include the *colors[] array and the colors are named differently than in the `wal` output. Please use the current git version of dwm, which can be found at http://git.suckless.org/dwm
 
-### chunkwm
+### yabai
 
-Before you start check where your pywal cache is located at. Run `wal` at least once and create a colorscheme. Usually you will find the generated scheme either in `~/.cache/wal/colors.yml` or `.cache/wal/colors.yml`. This depends on which OS you are on and how you installed pywal.
+Before you start check where your pywal cache is located at. Run `wal` at least once and create a colorscheme. Usually you will find the generated scheme either in `~/.cache/wal/colors.sh` or `.cache/wal/colors.sh`. This depends on which macOS version you are on and how you installed pywal.
 
-To use `wal` with chunkwm you need to modify chunkwm's configuration file (`~/.chunkwmrc`) in order to include colors from an different file, so that it includes these lines: 
-
-```
-source ~/.cache/wal/chunkwmcolors # replace the cache part of the path with your actual cache path as determined before
-
-NFOCUS=$(echo $FOCUS | sed 's/#//')
-NPRESE=$(echo $PRESE | sed 's/#//')
-
-chunkc set preselect_border_color        $NPRESE
-chunkc set focused_border_color          $NFOCUS
-```
-
-Now you need to define a new pywal template at `~/.config/wal/templates/` or `.config/wal/templates/` (again, depending on your installation) that is called `chunkwmcolors` with the following content:
+To use `wal` with yabai you need to modify yabai's configuration file (usually in `~/.yabairc` or `~/.config/yabai/yabairc`) in order to include colors from an different file, so that it includes these lines: 
 
 ```
-FOCUS=0xff{color2}
-PRESE=0xff{color1}
+source ~/.cache/wal/colors.sh # pywal scheme - update if needed
+
+# yabai template colours
+CBACK=$(echo $background | sed 's/#//')
+CFORE=$(echo $foreground | sed 's/#//')
+CACTV=$(echo $color3 | sed 's/#//')
+CNORM=$(echo $color1 | sed 's/#//')
+CINSE=$(echo $foreground | sed 's/#//')
+
+yabai -m config status_bar_background_color  0xff$CBACK
+yabai -m config status_bar_foreground_color  0xff$CFORE
+
+yabai -m config window_border                on
+yabai -m config window_border_width          4
+yabai -m config active_window_border_color   0xff$CACTV
+yabai -m config normal_window_border_color   0xff$CNORM
+yabai -m config insert_window_border_color   0xff$CINSE
 ```
 
-substituting {color1} and {color2} for whichever colors in your colorscheme you'd like to use for, respectively, the preselected window border and the focused window border. Do not put the actual color hexes here, just their names as per the `colors.yml` file in wal's cache folder.
+You should then be able to restart yabai (`brew services restart yabai` if installed through Homebrew) and be good to go.
 
-Run `wal` again after this to populate the config's `.chunkwmcolors` file from the template. Then restart `chunkwm`.
-
-A simple script function for writing the template and then generating the schemes from the current wallpaper might look like this:
+A simple script that uses osascript to retrieve your wallpaper and run wal could be:
 
 ```
 function pywal {
-    # ensure that the template file is available
-    echo "FOCUS=0xff{color2}" > ~/.config/wal/templates/chunkwmcolors
-    echo "PRESE=0xff{color1}" >> ~/.config/wal/templates/chunkwmcolors
-
     # generate color scheme from current wallpaper
     current_wallpaper="$(osascript -e 'tell app "finder" to get posix path of (get desktop picture as alias)')"
     wal -i $current_wallpaper -n
 }
 ```
 
-Put this into your `.zshrc` or whatever shell you happen to use and by running this command you will get a shiny chunkwm compatible color scheme. Restart chunkwm and you are good to go.
+Placing this into your `.zshrc`, `.bashrc`, or whatever rc file corresponding to your shell, will allow you to simply run `pywal` in a terminal and have your colours be updated easily.
 
 ## Application Launchers
 
