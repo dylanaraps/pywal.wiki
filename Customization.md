@@ -193,9 +193,7 @@ If you have not or do not wish to patch dwm, you will need to delete the last li
 
 ### yabai
 
-Before you start check where your pywal cache is located at. Run `wal` at least once and create a colorscheme. Usually you will find the generated scheme either in `~/.cache/wal/colors.sh` or `.cache/wal/colors.sh`. This depends on which macOS version you are on and how you installed pywal.
-
-To use `wal` with yabai you need to modify yabai's configuration file (usually in `~/.yabairc` or `~/.config/yabai/yabairc`) in order to include colors from an different file, so that it includes these lines: 
+Add the following lines to your yabai config file (usually in `~/.yabairc` or `~/.config/yabai/yabairc`), creating the file if it doesn't exist already: 
 
 ```
 source ~/.cache/wal/colors.sh # pywal scheme - update if needed
@@ -217,9 +215,9 @@ yabai -m config normal_window_border_color   0xff$CNORM
 yabai -m config insert_window_border_color   0xff$CINSE
 ```
 
-You should then be able to restart yabai (`brew services restart yabai` if installed through Homebrew) and be good to go.
+Restart yabai (`brew services restart yabai` if installed through Homebrew) and enjoy the colours.
 
-A simple script that uses osascript to retrieve your wallpaper and run wal could be:
+A simple script that uses osascript to retrieve your wallpaper and run pywal could be:
 
 ```
 function pywal {
@@ -229,7 +227,7 @@ function pywal {
 }
 ```
 
-Placing this into your `.zshrc`, `.bashrc`, or whatever rc file corresponding to your shell, will allow you to simply run `pywal` in a terminal and have your colours be updated easily.
+Placing this into your `.zshrc`, `.bashrc`, or whatever rc file corresponding to your shell, will allow you to simply run `pywal` in a terminal and update your colours easily.
 
 ## Application Launchers
 
