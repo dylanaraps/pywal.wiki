@@ -7,3 +7,4 @@ Below are plugins that have been written by either myself or another `wal` user.
 * [Razer peripherals](https://github.com/LoLei/razer-cli)
 * [Zathura](https://github.com/GideonWolfe/Zathura-Pywal)
 * [Gnuplot](https://github.com/GideonWolfe/Gnuplot-Pywal)
+* [cli-visualizer](https://github.com/aryakaul/cli-visualizer_pywal)
