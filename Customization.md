@@ -23,6 +23,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [vim](#vim)
     - [emacs](#emacs)
     - [JetBrains IDEs](#jetbrains-ides)
+    - [VS Code](#vscode)
 - **[Taskbars](#taskbars)**
     - [polybar](#polybar)
     - [lemonbar](#lemonbar)
@@ -311,6 +312,12 @@ Note: There's an ongoing discussion in [#43](https://github.com/dylanaraps/pywal
 ### JetBrains IDEs
 
 Follow the instructions on this [repository](https://github.com/Mr-SD/intellijPywal) to integrate pywal with intellij idea or any other jetbrains IDE.
+
+### VS Code
+
+Install the [Wal Theme extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=dlasagno.wal-theme).  It will automatically update your theme whenever pywal generates a new color palette.
+
+[Wal Theme Repository](https://github.com/dlasagno/vscode-wal-theme)
 
 
 ## Taskbars
