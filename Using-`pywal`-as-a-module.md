@@ -92,7 +92,7 @@ This function imports the colorscheme from a `json` file and returns a `dict` us
 See: **[Color `dict` format.](#color-dict-format)**
 
 
-### `pywal.sequences.send(colors, vte, cache_dir)`
+### `pywal.sequences.send(colors, cache_dir, to_send, vte_fix)`
 
 **Parameters:**
 
@@ -100,16 +100,20 @@ See: **[Color `dict` format.](#color-dict-format)**
     - Optional: `False`
     - Type: `dict`
     - Example: The output of `wal.create_palette()`
-- **`vte`**:
-    - Optional: `False`
-    - Type: `boolean`
-    - Set this to `True` if you're using a VTE based terminal.
-        - xfce4-terminal, termite, gnome-terminal etc.
 - **`cache_dir`**: 
     - Optional: `True`
     - Type: `string`
     - Default: `~/.cache/wal`
     - Only set this if you'd like to use a different cache location.
+- **`to_send`**:
+    - Optional: `False`
+    - Type: `boolean`
+    - Set this to `False` to disable sending sequences to all open terminals.
+- **`vte_fix`**:
+    - Optional: `False`
+    - Type: `boolean`
+    - Set this to `True` if you're using a VTE based terminal.
+        - xfce4-terminal, termite, gnome-terminal etc.
 
 **Returns:**
 
