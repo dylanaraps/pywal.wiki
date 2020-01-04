@@ -134,7 +134,7 @@ bindsym $mod+d exec dmenu_run -nb "$fg" -nf "$bg" -sb "$bg" -sf "$fg"
 
 ### bspwm
 
-The `bpswmrc` file is a shell script which makes using `wal`'s colors easy!
+The `bspwmrc` file is a shell script which makes using `wal`'s colors easy!
 
 ```sh
 # source the colors.
