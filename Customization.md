@@ -3,7 +3,7 @@
 Another customization example is a custom script I've created called `wal-set` \[1\]. This script uses the exported `colors.sh` file to apply the colors to my `lemonbar`, `dunst` and `startpage`. The script is executed using `wal`'s `-o` flag (`wal -i img.png -o wal-set`).
 
 
-\[1\] https://github.com/dylanaraps/bin/blob/master/wal-set
+\[1\] [wal-set](https://raw.githubusercontent.com/dylanaraps/bin/65c5c1acda3caf13dd7ff2fdbfc90b18b2adb40e/wal-set)
 
 ## Table of Contents
 
