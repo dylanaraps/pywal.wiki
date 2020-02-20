@@ -47,3 +47,6 @@ Note: These apply to all variables minus `wallpaper`.
 - `{var.rgba}`: Output the color in `rgba`.
 - `{var.xrgba}`: Output the color in `xrgb`.
 - `{var.strip}`: Output the color in `hex` (without a `#`).
+- `{var.red}`: Output the red value as float.
+- `{var.green}`: Output the green value as float.
+- `{var.blue}`: Output the blue value as float.
