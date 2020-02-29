@@ -36,6 +36,7 @@ The default `rofi` configuration in `pywal` has both a light and dark variation.
 - `{background}`: Background color.
 - `{foreground}`: Foreground color.
 - `{cursor}`: Cursor color.
+- `{alpha}`: Transparency, if provided via the `-a` flag. Default 0.
 - `{wallpaper}`: The full path to the current wallpaper.
 
 **Modifiers**
