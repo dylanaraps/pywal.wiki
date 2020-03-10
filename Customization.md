@@ -33,6 +33,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [st](#st)
     - [PuTTY](#putty)
     - [Terminal.sexy](#terminalsexy)
+    - [Alacritty on MacOS](#alacritty-on-macos)
 - **[Web Files](#web-files)**
     - [CSS variables](#css-variables)
     - [SCSS variables](#scss-variables)
