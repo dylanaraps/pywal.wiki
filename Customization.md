@@ -409,6 +409,10 @@ If you want to make it work with alpha patch, you have to change `colors-wal-st.
 
 You can import `wal`'s colors into Terminal.sexy by copy-pasting the contents of the `colors.Xresources` file located in the cache directory.
 
+### Alacritty on MacOS
+
+On MacOS the colors do not get set in the `alacritty` config correctly. Luckily, a generous member of the community created a [script](https://github.com/egeesin/alacritty-color-export) to run to get this working. Just follow the instructions in the README. You may have to restart `alacritty` for the colors to correctly change.
+
 
 ## Web Files
 
