@@ -23,7 +23,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [vim](#vim)
     - [emacs](#emacs)
     - [JetBrains IDEs](#jetbrains-ides)
-    - [VS Code](#vscode)
+    - [VS Code](#vs-code)
 - **[Taskbars](#taskbars)**
     - [polybar](#polybar)
     - [lemonbar](#lemonbar)
