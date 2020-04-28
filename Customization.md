@@ -42,6 +42,9 @@ Another customization example is a custom script I've created called `wal-set` \
     - [Shell Variables](#shell-variables)
     - [JSON file](#json-file)
     - [YAML file](#yaml-file)
+- **[Peripheral](#peripheral)**
+    - [Logitech keyboards](#logitech-keyboards)
+    - [Razer](#razer)
 - **[Other Tools](#other-tools)**
     - [tabbed](#tabbed)
 
@@ -630,6 +633,20 @@ colors:
     color14: "#F1C9CB"
     color15: "#D2E2D0"
 ```
+
+## Peripheral
+
+### Logitech keyboards
+
+You can use [g810-led utility](https://github.com/MatMoul/g810-led), to change RGB of Logitech G213, G410, G413, G512, G513, G610, G810, G910 and GPRO Keyboards
+
+Basic script for pywal  [here](https://gist.github.com/mrt0rtikize/2b4964b3f2f62006c94744c92dbf97e5)
+
+### Razer
+
+For Razer peripherals you can use [razer-cli utility](https://github.com/LoLei/razer-cli#example-usage-with-pywal)
+
+
 
 ## Other Tools
 
