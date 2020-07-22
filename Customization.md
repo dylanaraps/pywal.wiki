@@ -371,9 +371,9 @@ lemonbar -B "$color0" -F "$color8" # Other flags here.
 
 ### Konsole
 
-`wal` generates a Konsole colorscheme that can be imported into Konsole. The file is called `colors-konsole.colorscheme` and is located in the cache folder. This colorscheme can be symlinked into the Konsole theme folder using, for example,
+`wal` generates a KDE colorscheme that can be imported into Konsole for KDE 4 or lower. The file is called `colors-konsole.colorscheme` and is located in the cache folder. This colorscheme can be symlinked into the Konsole theme folder using, for example,
 
-`ln ~/.cache/wal/colors-konsole.colorscheme ~/.local/share/konsole `
+`ln ~/.cache/wal/colors-konsole.colorscheme ~/.local/share/konsole`
 
 Although the symlink does not need to be updated after running pywal, a restart (or theme switch) of Konsole is needed to pick up the new color scheme.
 
