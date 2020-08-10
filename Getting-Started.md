@@ -37,8 +37,7 @@ optional arguments:
   --preview             Print the current color palette.
   --vte                 Fix text-artifacts printed in VTE terminals.
   -c                    Delete all cached colorschemes.
-  -i "/path/to/img.jpg"
-                        Which image or directory to use.
+  -i "/path/to/img.jpg" Which image or directory to use.
   -l                    Generate a light colorscheme.
   -n                    Skip setting the wallpaper.
   -o "script_name"      External script to run after "wal".
