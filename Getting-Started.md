@@ -62,6 +62,7 @@ Add this line to your shell startup file. (`.bashrc`, `.zshrc`, `.mkshrc` etc.)
 # Import colorscheme from 'wal' asynchronously
 # &   # Run the process in the background.
 # ( ) # Hide shell job control messages.
+# Not supported in the "fish" shell.
 (cat ~/.cache/wal/sequences &)
 
 # Alternative (blocks terminal for 0-3ms)
