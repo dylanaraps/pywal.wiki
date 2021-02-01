@@ -9,6 +9,9 @@ Another customization example is a custom script I've created called `wal-set` \
 
 - **[Applications](#applications)**
     - [Steam](#steam)
+    - [Discord](#discord)
+    - [Zathura](#zathura)
+    - [Telegram](#telegram)
     - [mocp](#mocp)
 - **[Window Managers](#window-managers)**
     - [i3](#i3)
@@ -47,6 +50,8 @@ Another customization example is a custom script I've created called `wal-set` \
     - [Razer](#razer)
 - **[Other Tools](#other-tools)**
     - [tabbed](#tabbed)
+    - [lightdm](#lightdm)
+    - [gnuplot](#gnuplot)
 
 ## Applications
 
@@ -55,6 +60,26 @@ Another customization example is a custom script I've created called `wal-set` \
 You can use `wal_steam` to theme Steam using the colors from `wal`.
 
 https://github.com/kotajacob/wal_steam
+
+### Discord
+
+You can use either `pywal-discord` or `wal-discord` to theme Discord using the colors from `wal`.
+
+https://github.com/FilipLitwora/pywal-discord
+
+https://github.com/guglicap/wal-discord
+
+### Zathura
+
+You can use `Zathura-Pywal` to theme Zathura using the colors from `wal`.
+
+https://github.com/GideonWolfe/Zathura-Pywal
+
+### Telegram
+
+You can use `telegram-palette-gen` to theme Telegram using the colors from `wal`.
+
+https://github.com/agnipau/telegram-palette-gen
 
 ### `mocp`
 
@@ -664,3 +689,15 @@ For Razer peripherals you can use [razer-cli utility](https://github.com/LoLei/r
 (Replace \<USER\> with your username.)
 
 **NOTE**: this `#include` must be on the same line as what was previously deleted.
+
+### Lightdm
+
+You can use `slickgreeter-pywal` to change lightdm-slick-greeter's theme using the colors from `wal`.
+
+https://github.com/Paul-Houser/slickgreeter-pywal
+
+### Gnuplot
+
+You can use `Gnuplot-Pywal` to theme Gnuplot using the colors from `wal`.
+
+https://github.com/GideonWolfe/Gnuplot-Pywal
