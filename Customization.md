@@ -16,6 +16,7 @@ Another customization example is a custom script I've created called `wal-set` \
 - **[Window Managers](#window-managers)**
     - [i3](#i3)
     - [bspwm](#bspwm)
+    - [qtile](#qtile)
     - [sway](#sway)
     - [dwm](#dwm)
     - [yabai](#yabai)
