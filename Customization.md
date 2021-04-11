@@ -178,7 +178,27 @@ bspc config presel_feedback_color "$color1"
 # Use the line below if you are on bspwm < 0.9.4
 #bspc config presel_border_color "$color1"
 ```
+### Qtile
+to config.py add:
+```
+colors = []
+cache='/home/username/.cache/wal/colors'
+def load_colors(cache):
+    with open(cache, 'r') as file:
+        for i in range(8):
+            colors.append(file.readline().strip())
+    colors.append('#ffffff')
+    lazy.reload()
+load_colors(cache)
 
+```
+and then use 
+```
+colors[0]
+```
+format to customize colors
+after changing wallpaper with ```wal -i /path/to/image``` reload qtile with super+ctrl+r (by default)
+to apply colors.
 
 ### sway
 
