@@ -242,6 +242,28 @@ If you have not or do not wish to patch dwm, you will need to delete the last li
 
 **A**: 6.1 and older dwm releases do not include the *colors[] array and the colors are named differently than in the `wal` output. Please use the current git version of dwm, which can be found at http://git.suckless.org/dwm
 
+**Q**: "I get error when I try to (re)compile dwm while there is no `.cache/wal/colors-wal-dwm.h` (there is no `wal` theme set yet)"
+
+**A**: Just set a theme, after that it will perfectly compile. If you want to be able to compile dwm even when there is no a `wal` theme set you can use the following block of code instead:
+
+```
+#define wal "/home/<USER>/.cache/wal/colors-wal-dwm.h"
+
+#if __has_include(wal)
+#include wal
+#else
+static const char col_gray3[]       = "#bbbbbb";
+static const char col_gray4[]       = "#eeeeee";
+static const char col_cyan[]        = "#005577";
+static const char col_urgborder[]   = "#ff0000";
+static const char *colors[][3]      = {
+   /*               fg         bg         border   */
+   [SchemeNorm] = { col_gray3, col_gray1, col_gray2 },
+   [SchemeSel]  = { col_gray4, col_cyan,  col_cyan  },
+   [SchemeUrg]  = { col_gray4, col_cyan,  col_urgborder  },
+#endif
+```
+
 ### yabai
 
 Add the following lines to your yabai config file (usually in `~/.yabairc` or `~/.config/yabai/yabairc`), creating the file if it doesn't exist already: 
