@@ -236,7 +236,10 @@ This also assumes you have the "Urgent" color patch for dwm.
 
 You can find the official patch [here](https://dwm.suckless.org/patches/urgentborder/dwm-6.1-urg-border.diff)
 
-If you have not or do not wish to patch dwm, you will need to delete the last line of pywal's exported config.
+If you have not or do not wish to patch dwm, you will need to delete the lines of pywal's exported config which contain "urg". This config located at `.cache/wal/colors-wal-dwm.h`. Note that whenever you restart/reconfigure `pywal`, you will need to delete these lines yet again. To solve this problem, we can use a [User Template](https://github.com/dylanaraps/pywal/wiki/User-Template-Files).
+
+Perform the following scommand to stop pywal from re-generating the default template:
+- `cp .cache/wal/colors-wal-dwm.h .config/wal/templates`
 
 **Q**: "I do not have a *colors[] array in my config.h?"
 
