@@ -312,10 +312,10 @@ Placing this into your `.zshrc`, `.bashrc`, or whatever rc file corresponding to
 Add one of the following lines to your `rofi` config file inside the `configuration{...}` block located in `~/.config/rofi/config.rasi`. If the file doesn't exist, you can just create it.
 
 ```
-# Dark theme.
+/* Dark theme. */
 @import "~/.cache/wal/colors-rofi-dark"
 
-# Light theme.
+/* Light theme. */
 @import "~/.cache/wal/colors-rofi-light"
 ```
 
