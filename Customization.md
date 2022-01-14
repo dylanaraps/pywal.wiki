@@ -78,9 +78,9 @@ https://github.com/GideonWolfe/Zathura-Pywal
 
 ### Telegram
 
-You can use `telegram-palette-gen` to theme Telegram using the colors from `wal`.
+You can use `wal-telegram` to theme Telegram using the colors from `wal`.
 
-https://github.com/agnipau/telegram-palette-gen
+https://github.com/guillaumeboehm/wal-telegram
 
 ### `mocp`
 
