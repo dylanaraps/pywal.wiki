@@ -9,3 +9,4 @@ Below are plugins that have been written by either myself or another `wal` user.
 * [Zathura](https://github.com/GideonWolfe/Zathura-Pywal)
 * [Gnuplot](https://github.com/GideonWolfe/Gnuplot-Pywal)
 * [cli-visualizer](https://github.com/aryakaul/cli-visualizer_pywal)
+* [Element](https://github.com/acxz/element-wal)
