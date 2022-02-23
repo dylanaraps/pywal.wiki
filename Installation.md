@@ -94,6 +94,10 @@ export PATH="${PATH}:${HOME}/.local/bin/"
 
 `pywal` is availalble in Nixpkgs as `pywal`
 
+#### Void Linux
+
+`pywal` is availalble in the main Void Linux repo as `pywal`
+
 #### Source Mage GNU/Linux
 
 `pywal` is available in test grimoire as `pywal`
