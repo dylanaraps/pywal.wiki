@@ -13,6 +13,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [Zathura](#zathura)
     - [Telegram](#telegram)
     - [mocp](#mocp)
+    - [Chromium](#chromium)
 - **[Window Managers](#window-managers)**
     - [i3](#i3)
     - [bspwm](#bspwm)
@@ -89,6 +90,12 @@ Use the following theme file.
 - Save the below file as `~/.moc/themes/wal`
 - Add the following line to your `mocp` config.
     - `Theme = wal`
+
+### Chromium
+
+You can `ChromiumPywal` to theme Chrome/Chromium using the colors from `wal`
+
+https://github.com/metafates/ChromiumPywal
 
 ```
 background           = default default
