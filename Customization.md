@@ -91,12 +91,6 @@ Use the following theme file.
 - Add the following line to your `mocp` config.
     - `Theme = wal`
 
-### Chromium
-
-You can `ChromiumPywal` to theme Chrome/Chromium using the colors from `wal`
-
-https://github.com/metafates/ChromiumPywal
-
 ```
 background           = default default
 frame                = black   default
@@ -135,6 +129,11 @@ message              = yellow  default
 plist_time           = magenta default
 ```
 
+### Chromium
+
+You can `ChromiumPywal` to theme Chrome/Chromium using the colors from `wal`
+
+https://github.com/metafates/ChromiumPywal
 
 ## Window Managers
 
