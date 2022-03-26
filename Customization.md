@@ -131,7 +131,7 @@ plist_time           = magenta default
 
 ### Chromium
 
-You can `ChromiumPywal` to theme Chrome/Chromium using the colors from `wal`
+You can use `ChromiumPywal` to theme Chrome/Chromium using the colors from `wal`
 
 https://github.com/metafates/ChromiumPywal
 
