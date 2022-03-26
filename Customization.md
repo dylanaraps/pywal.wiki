@@ -24,6 +24,7 @@ Another customization example is a custom script I've created called `wal-set` \
 - **[Application Launchers](#application-launchers)**
     - [rofi](#rofi)
     - [dmenu](#dmenu)
+    - [Alfred](#afred)
 - **[Text Editors](#text-editors)**
     - [vim](#vim)
     - [emacs](#emacs)
@@ -360,6 +361,12 @@ Alternatively, you can modify dmenu's config.h file to apply the colors to all d
 ```
 #include "/home/<USER>/.cache/wal/colors-wal-dmenu.h"
 ```
+
+### Alfred
+
+You can use `AlfredPywal` to generate pywal theme for Alfred 4
+
+https://github.com/metafates/AlfredPywal
 
 ## Text Editors
 
