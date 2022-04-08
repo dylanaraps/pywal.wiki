@@ -36,7 +36,7 @@ Run the command below, does the background color of your terminal become red?
 ```sh
 printf "%b" "\033]11;#ff0000\007"
 ```
-**Note:** Before test, cleaning your currently memory Xresources with `xrdb -remove *` Because **.Xresources** file overide `printf "%b" "\033]11;#ff0000\007"` command
+**Note:** Before the test, clean your current memory's Xresources with `xrdb -remove *`. The **.Xresources** file overrides the `printf "%b" "\033]11;#ff0000\007"` command.
 
 If your terminal's background color is now red, your terminal should work with `wal`.
 
