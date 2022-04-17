@@ -316,7 +316,7 @@ Placing this into your `.zshrc`, `.bashrc`, or whatever rc file corresponding to
 
 ### rofi
 
-Add one of the following lines to your `rofi` config file inside the `configuration{...}` block located in `~/.config/rofi/config.rasi`. If the file doesn't exist, you can just create it.
+Add one of the following lines to your `rofi` config file outside the `configuration{...}` block located in `~/.config/rofi/config.rasi`. If the file doesn't exist, you can just create it.
 
 ```
 /* Dark theme. */
