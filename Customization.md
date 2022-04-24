@@ -14,6 +14,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [Telegram](#telegram)
     - [mocp](#mocp)
     - [Chromium](#chromium)
+    - [Firefox (and Thunderbird)](#firefox)
 - **[Window Managers](#window-managers)**
     - [i3](#i3)
     - [bspwm](#bspwm)
@@ -135,6 +136,14 @@ plist_time           = magenta default
 You can use `ChromiumPywal` to theme Chrome/Chromium using the colors from `wal`
 
 https://github.com/metafates/ChromiumPywal
+
+
+### Firefox
+
+You can use `pywalfox` to theme Firefox and/or Thunderbird using the colors from `wal`.
+
+https://github.com/Frewacom/pywalfox
+
 
 ## Window Managers
 
