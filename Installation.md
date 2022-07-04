@@ -8,8 +8,9 @@
     - [Manual/Git install](#manualgit-install)
     - [OS/Distro Packages](#osdistro-packages)
         - [Arch Linux](#arch-linux)
-- **[Backends](#backends)**
-
+        - [Nixpkgs/NixOS](#nixpkgs-nixos)
+        - [Void Linux](#void-linux)
+        - [Source Mage GNU/Linux](#source-mage-gnu-linux)
 
 ## Requirements
 
@@ -86,19 +87,19 @@ export PATH="${PATH}:${HOME}/.local/bin/"
 
 ### OS/Distro Packages
 
-#### Arch Linux
+#### <a name="arch-linux"></a> Arch Linux
 
 `pywal` is available in the Arch Linux repos as `python-pywal`.
 
-#### Nixpkgs/NixOS
+#### <a name="nixpkgs-nixos"></a> Nixpkgs/NixOS
 
 `pywal` is availalble in Nixpkgs as `pywal`
 
-#### Void Linux
+#### <a name="void-linux"></a> Void Linux
 
 `pywal` is availalble in the main Void Linux repo as `pywal`
 
-#### Source Mage GNU/Linux
+#### <a name="source-mage-gnu-linux"></a> Source Mage GNU/Linux
 
 `pywal` is available in test grimoire as `pywal`
 
