@@ -10,3 +10,4 @@ Below are plugins that have been written by either myself or another `wal` user.
 * [Gnuplot](https://github.com/GideonWolfe/Gnuplot-Pywal)
 * [cli-visualizer](https://github.com/aryakaul/cli-visualizer_pywal)
 * [Element](https://github.com/acxz/element-wal)
+* [Pwy](https://github.com/png261/pwy)
