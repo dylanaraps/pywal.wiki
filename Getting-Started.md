@@ -41,7 +41,7 @@ optional arguments:
   -l                    Generate a light colorscheme.
   -n                    Skip setting the wallpaper.
   -o "script_name"      External script to run after "wal".
-  -q                    Quiet mode, don't print anything.
+  -q                    Quiet mode, do not print anything.
   -r                    'wal -r' is deprecated: Use (cat
                         ~/.cache/wal/sequences &) instead.
   -R                    Restore previous colorscheme.
