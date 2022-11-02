@@ -103,6 +103,24 @@ export PATH="${PATH}:${HOME}/.local/bin/"
 
 `pywal` is available in test grimoire as `pywal`
 
+#### MacOS
+`pywal` should be installed on MacOS with the following command
+
+```sh
+# Downloads the master release, the pip release is not functional out-of-the box for MacOS
+pip install --user https://github.com/dylanaraps/pywal/archive/master.zip
+
+#Prints your pywal installation path
+pip show pywal | grep "Location"
+
+```
+
+Then, paste the path from above in place of the word replace below into a line of your .bashrc/.zshrc/other:
+
+```sh
+export PATH="${PATH}:REPLACE"
+```
+
 ## Backends
 
 If you want to enable alternative backends, install the supported backend via pip. To install `colorz` for example:
