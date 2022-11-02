@@ -11,6 +11,8 @@
         - [Nixpkgs/NixOS](#nixpkgs-nixos)
         - [Void Linux](#void-linux)
         - [Source Mage GNU/Linux](#source-mage-gnu-linux)
+        - [MacOS](#MacOS)
+
 
 ## Requirements
 
@@ -103,7 +105,7 @@ export PATH="${PATH}:${HOME}/.local/bin/"
 
 `pywal` is available in test grimoire as `pywal`
 
-#### MacOS
+#### <a name="MacOS"></a> MacOS
 `pywal` should be installed on MacOS with the following command
 
 ```sh
