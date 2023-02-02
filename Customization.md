@@ -519,16 +519,6 @@ On MacOS the colors do not get set in the `alacritty` config correctly. Luckily,
 
 See mako [wiki page](https://github.com/emersion/mako/wiki/Pywal-integration-&-life-update)
 
-### Konsole
-
-`wal` generates a KDE colorscheme that can be imported into Konsole. The file is called `colors-konsole.colorscheme` and is located in the cache folder. This colorscheme can be symlinked into the Konsole theme folder using, for example,
-
-`ln -s ~/.cache/wal/colors-konsole.colorscheme ~/.local/share/konsole`
-
-Although the symlink does not need to be updated after running pywal, a restart (or theme switch) of Konsole is needed to pick up the new color scheme.
-
-Plasma5 (outside Konsole) is not supported by `wal`.
-
 ## Web Files
 
 
