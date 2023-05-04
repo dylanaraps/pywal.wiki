@@ -157,7 +157,7 @@ This function takes template files from a directory, substitutes the markers and
 - **`export_type`**: 
     - Optional: `False`
     - Type: `string`
-    - Values: `css`, `konsole`, `scss`, `xresources`, `json`, `putty`, `shell`, `yaml`
+    - Values: `css`, `dmenu`, `dwm`, `st`, `tabbed`, `gtk2`, `json`, `konsole`, `kitty`, `plain`, `putty`, `rofi`, `scss`, `shell`, `speedcrunch`, `sway`, `tty`, `waybar`, `xresources`, `xmonad`, `yaml`
     - Which template file to export.
     - Example: `pywal.export(colors, "css", "/path/to/save_file.css")`
 - **`output_file`**: 
