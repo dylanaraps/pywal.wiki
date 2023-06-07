@@ -155,6 +155,8 @@ To use `wal` with i3 you have to make some modifications to your i3 config file.
 
 i3 can read colors from `Xresources` into config variables! This allows us to change i3's colors dynamically. On run `wal` will detect that you're running i3 and reload your config for you. If you've set it up correctly i3 will then use your new colorscheme.
 
+You can also set the colors of i3status and i3bar. The example below shows how to change the colors of i3status. For more information on i3status/i3bar see https://i3wm.org/docs/userguide.html#_colors
+
 Example:
 
 ```sh
