@@ -70,10 +70,13 @@ https://github.com/kotajacob/wal_steam
 ### Discord
 
 You can use either `pywal-discord` or `wal-discord` to theme Discord using the colors from `wal`.
+There is also `discord-wal-theme` for a Vencord compatible template file (especially notable for Windows users).
 
 https://github.com/FilipLitwora/pywal-discord
 
 https://github.com/guglicap/wal-discord
+
+https://github.com/Gremious/discord-wal-theme-template
 
 ### Zathura
 
