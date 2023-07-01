@@ -268,7 +268,7 @@ See `man 5 sway` on how to set wallpapers and colors.
 
 This also assumes you have the "Urgent" color patch for dwm.
 
-You can find the official patch [here](https://dwm.suckless.org/patches/urgentborder/dwm-6.1-urg-border.diff)
+You can find the official patch [here](https://dwm.suckless.org/patches/urgentborder/dwm-6.2-urg-border.diff)
 
 If you have not or do not wish to patch dwm, you will need to delete the lines of pywal's exported config which contain "urg". This config is located at `.cache/wal/colors-wal-dwm.h`. Note that whenever you restart/reconfigure `pywal`, you will need to delete these lines yet again. To solve this problem, we can use a [User Template](https://github.com/dylanaraps/pywal/wiki/User-Template-Files). See the command below.
 
