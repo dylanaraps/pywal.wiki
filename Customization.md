@@ -41,6 +41,8 @@ Another customization example is a custom script I've created called `wal-set` \
     - [PuTTY](#putty)
     - [Terminal.sexy](#terminalsexy)
     - [Alacritty on MacOS](#alacritty-on-macos)
+- **[Terminal Multiplexer/Workspace](#terminal-multiplexer-workspace)**
+    - [Zellij](#zellij)
 - **[Notification daemons](#notification-daemons)**
     - [mako](#mako)
 - **[Web Files](#web-files)**
@@ -529,6 +531,11 @@ You can import `wal`'s colors into Terminal.sexy by copy-pasting the contents of
 
 On MacOS the colors do not get set in the `alacritty` config correctly. Luckily, a generous member of the community created a [script](https://github.com/egeesin/alacritty-color-export) to run to get this working. Just follow the instructions in the README. You may have to restart `alacritty` for the colors to correctly change.
 
+## Terminal Emulators
+### Zellij
+You can use ZellijPywal to theme [Zellij](https://github.com/zellij-org/zellij) using the colors from wal
+
+https://github.com/nicoandresr/ZellijPywal
 
 ## Notification Daemons
 ### mako
