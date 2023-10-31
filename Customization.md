@@ -17,6 +17,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [Firefox (and Thunderbird)](#firefox)
 - **[Window Managers](#window-managers)**
     - [i3](#i3)
+    - [awesome](#awesomewm)
     - [bspwm](#bspwm)
     - [qtile](#qtile)
     - [sway](#sway)
@@ -197,6 +198,31 @@ bar {
 bindsym $mod+d exec dmenu_run -nb "$fg" -nf "$bg" -sb "$bg" -sf "$fg"
 ```
 
+### awesomewm
+
+To use `wal` with awesome you have to use the Xresources theme.
+
+The Xresources Theme comes with awesomewm pre-installed, and can be found in `/usr/share/awesome/themes` directory. It loads colors from `Xresources`. This allows us to change awesome's colors dynamically.
+
+Unlike i3, wal does not automatically reload your awesome configuration for you, that you have to do yourself.
+
+wal generates a colors.Xresources file. You have to link it to `~/.Xresources`.
+```bash
+ln -sf ~/.cache/wal/colors.Xresources ~/.Xresources
+```
+
+Then modify your `rc.lua` to use Xresources Theme
+
+Replace this
+```lua
+beautiful.init(gears.filesystem.get_themes_dir() .. "default/theme.lua")
+```
+with this
+```lua
+beautiful.init(gears.filesystem.get_themes_dir() .. "xresources/theme.lua")
+```
+
+Now, Reload your configuration using `Ctrl-Mod-R`
 
 ### bspwm
 
