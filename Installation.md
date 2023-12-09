@@ -47,7 +47,7 @@ If your terminal's background color is now red, your terminal should work with `
 **Terminals that DON'T work with `wal`.**
 
 - Konsole. [#24](https://github.com/dylanaraps/pywal/issues/24)
-- Hyper. https://github.com/zeit/hyper/issues/2038
+- Hyper. https://github.com/vercel/hyper/issues/2038
 - Terminal.app.
 - Terminology. [#50](https://github.com/dylanaraps/pywal/issues/50)
 - st.
