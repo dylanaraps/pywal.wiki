@@ -188,9 +188,9 @@ client.background       $bg
 bar {
     status_command i3status
     colors {
-        background #bg
-        statusline #fg
-        separator #fg
+        background $bg
+        statusline $fg
+        separator $fg
     }
 }
 
