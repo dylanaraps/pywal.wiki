@@ -57,6 +57,7 @@ Another customization example is a custom script I've created called `wal-set` \
 - **[Peripheral](#peripheral)**
     - [Logitech keyboards](#logitech-keyboards)
     - [Razer](#razer)
+    - [Asus ROG Laptops](#asusrog)
 - **[Other Tools](#other-tools)**
     - [tabbed](#tabbed)
     - [lightdm](#lightdm)
@@ -796,6 +797,9 @@ Basic script for pywal  [here](https://gist.github.com/mrt0rtikize/2b4964b3f2f62
 
 For Razer peripherals you can use [razer-cli utility](https://github.com/LoLei/razer-cli#example-usage-with-pywal)
 
+### Asus ROG Laptops
+
+For ROG STRIX and TUF Laptops that have Aura RGB backlight and support ```asusctl```, you can use [wal-asusrog](https://github.com/Flexksx/wal-asusrog.git)
 
 
 ## Other Tools
