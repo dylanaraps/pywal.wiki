@@ -60,7 +60,7 @@ If your terminal's background color is now red, your terminal should work with `
 **System-wide install (*`sudo`*)**
 
 ```sh
-pip3 install pywal
+sudo pip3 install pywal
 ```
 
 **User install (*No `sudo`*)**
